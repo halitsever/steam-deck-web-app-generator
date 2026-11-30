@@ -37,6 +37,11 @@ export const guides: Guide[] = [
     summary: "Valve's steps for the Steam client on any PC and for Steam Deck, and how the generator adds a website.",
   },
   {
+    path: "/guides/steam-deck-moonlight",
+    title: "Moonlight on Steam Deck",
+    summary: "Install Moonlight from Discover, add it to Game Mode and pair it with Sunshine to stream games from your PC.",
+  },
+  {
     path: "/guides/install-chrome-steam-deck",
     title: "Install Chrome on Steam Deck",
     summary: "Get Google Chrome from Discover, add it to Game Mode, then give single sites their own shortcuts.",
