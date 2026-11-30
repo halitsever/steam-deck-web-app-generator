@@ -41,9 +41,9 @@ useHead({
     published="2026-11-30"
   >
     <p class="guide-lead">
-      <a href="https://moonlight-stream.org/" target="_blank" rel="noreferrer">Moonlight</a> is an open-source app that streams games from your PC to another device. The PC runs a host app such as Sunshine, and the
-      Steam Deck runs Moonlight. Games run on the PC's hardware and you play them on the Deck. Below are the steps from Moonlight's and Sunshine's own docs, plus the Steam Deck part: installing Moonlight in Desktop Mode
-      and adding it to Game Mode.
+      <a href="https://moonlight-stream.org/" target="_blank" rel="noreferrer">Moonlight</a> is an open-source app that streams games from your PC to another device. The PC runs a host app such as Sunshine, and the Steam
+      Deck runs Moonlight. Games run on the PC's hardware and you play them on the Deck. Below are the steps from Moonlight's and Sunshine's own docs, plus the Steam Deck part: installing Moonlight in Desktop Mode and
+      adding it to Game Mode.
     </p>
 
     <h2>What you need</h2>
@@ -111,8 +111,8 @@ useHead({
       <li>Open your Library, go to the <strong>Non-Steam</strong> tab and launch Moonlight.</li>
       <li>Choose your PC and the app or game to stream. Resolution, frame rate and bitrate are in Moonlight's settings.</li>
       <li>
-        To end the stream, hold Start, Select, L1 and R1 together, which on the Deck are the Menu button, the View button and both bumpers. With a keyboard, Ctrl+Alt+Shift+Q ends the stream and leaves the game
-        running on the PC.
+        To end the stream, hold Start, Select, L1 and R1 together, which on the Deck are the Menu button, the View button and both bumpers. With a keyboard, Ctrl+Alt+Shift+Q ends the stream and leaves the game running on
+        the PC.
       </li>
     </ol>
 
@@ -136,16 +136,16 @@ useHead({
     <p>
       Moonlight's guide recommends pairing on your home network first. After that you have a few options, all covered in its
       <a href="https://github.com/moonlight-stream/moonlight-docs/wiki/Setup-Guide#streaming-over-the-internet" target="_blank" rel="noreferrer">internet streaming section</a>. Sunshine has a UPnP option in the Network
-      section of its settings that forwards the ports for you, if your router allows UPnP. Where that does not work, for example behind carrier-grade NAT, you can put both devices on Tailscale or ZeroTier and add the PC to
-      Moonlight by its address on that network.
+      section of its settings that forwards the ports for you, if your router allows UPnP. Where that does not work, for example behind carrier-grade NAT, you can put both devices on Tailscale or ZeroTier and add the PC
+      to Moonlight by its address on that network.
     </p>
 
     <h2>Moonlight or Steam Remote Play?</h2>
     <p>
       The Deck can already stream from a PC through Steam. Valve's
       <a href="https://help.steampowered.com/en/faqs/view/0689-74B8-92AC-10F2" target="_blank" rel="noreferrer">Remote Play page</a>
-      says every Steam game can be streamed between your own computers, with Steam logged in on both. Moonlight and Sunshine take more setup, but they stream any program you add to
-      Sunshine and your whole desktop, so games from other launchers work too.
+      says every Steam game can be streamed between your own computers, with Steam logged in on both. Moonlight and Sunshine take more setup, but they stream any program you add to Sunshine and your whole desktop, so
+      games from other launchers work too.
     </p>
 
     <h2>Cloud gaming and websites in Game Mode</h2>

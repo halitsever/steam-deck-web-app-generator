@@ -67,13 +67,13 @@ useHead({
 
     <h3>When the game is not in the list</h3>
     <p>
-      The list shows installed programs, and a game from another store is often missing. Click <strong>Browse</strong> and go to the folder the game is installed in. On Windows, pick the game's <code>.exe</code> file.
-      On a Mac, pick the app, usually in the Applications folder. On Linux, pick the program or launch script. Click <strong>Open</strong>, make sure the game is ticked in the list, and click
+      The list shows installed programs, and a game from another store is often missing. Click <strong>Browse</strong> and go to the folder the game is installed in. On Windows, pick the game's <code>.exe</code> file. On
+      a Mac, pick the app, usually in the Applications folder. On Linux, pick the program or launch script. Click <strong>Open</strong>, make sure the game is ticked in the list, and click
       <strong>Add Selected Programs</strong>.
     </p>
     <p>
-      Games from the Epic Games Store, GOG, itch.io or any other store are added this way, from the folder that store installed them to. The shortcut points at a file on that computer, so add it on each computer
-      where the game is installed.
+      Games from the Epic Games Store, GOG, itch.io or any other store are added this way, from the folder that store installed them to. The shortcut points at a file on that computer, so add it on each computer where
+      the game is installed.
     </p>
 
     <h3>Rename it or change how it starts</h3>
