@@ -1147,6 +1147,7 @@ textarea {
 .hints-left,
 .hints-right {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   gap: 4px;
 }
@@ -1302,11 +1303,15 @@ textarea {
     max-height: 280px;
   }
 
+  /* Four labelled hints must fit in one row down to 381px, where the labels hide. */
   .hint-bar {
-    padding: 8px 12px;
+    padding: 8px 10px;
+  }
+  .hints-left {
+    gap: 0;
   }
   .hint {
-    padding: 6px 8px;
+    padding: 6px 5px;
     font-size: 11px;
     gap: 6px;
   }
