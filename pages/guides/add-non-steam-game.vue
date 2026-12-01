@@ -85,7 +85,7 @@ useHead({
 
     <h3>Change the icon and artwork</h3>
     <p>
-      A new shortcut has no icon or cover art. For the icon, open <strong>Properties</strong> and click the square box next to the name under <strong>Shortcut</strong>, then pick an image file. For the cover, right-click
+      A new shortcut has no cover art. To change the icon, open <strong>Properties</strong> and click the square box next to the name under <strong>Shortcut</strong>, then pick an image file. For the cover, right-click
       the game in the Library grid and choose <strong>Manage</strong> &gt; <strong>Set Custom Artwork</strong>. On the game's page, right-click the wide banner above the <strong>Play</strong> button for
       <strong>Set Custom Background</strong> and <strong>Set Custom Logo</strong>. For ready-made images, see the <NuxtLink to="/guides/steamgriddb-steam-deck">SteamGridDB guide</NuxtLink>.
     </p>
