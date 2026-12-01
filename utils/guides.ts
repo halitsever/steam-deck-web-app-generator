@@ -27,6 +27,11 @@ export const guides: Guide[] = [
     summary: "NVIDIA's own Steam Deck installer, and the browser shortcut as a fallback.",
   },
   {
+    path: "/guides/steam-deck-amazon-luna",
+    title: "Amazon Luna on Steam Deck",
+    summary: "Add luna.amazon.com to Game Mode as a Chrome shortcut, and what Amazon supports for browsers, countries and controllers.",
+  },
+  {
     path: "/guides/steam-deck-web-browser",
     title: "Use a web browser in Steam Deck Game Mode",
     summary: "Add Chrome itself for general browsing, or a single site as its own launcher.",

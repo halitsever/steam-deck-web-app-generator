@@ -31,7 +31,7 @@
       GeForce NOW also runs in a browser at play.geforcenow.com, but NVIDIA's
       <a href="https://www.nvidia.com/en-us/geforce-now/system-reqs/" target="_blank" rel="noreferrer">system requirements</a>
       list Chrome on Windows, macOS and Chromebook only. Chrome on SteamOS is not on that list, while the Steam Deck app is. A Chrome shortcut may still help if the app will not install or you want a second way in, but
-      expect the app to be the one NVIDIA supports.
+      expect the app to be the one NVIDIA supports. Amazon Luna has no Steam Deck app, so the <NuxtLink to="/guides/steam-deck-amazon-luna">Amazon Luna guide</NuxtLink> uses a Chrome shortcut as the main route.
     </p>
 
     <h2>Add play.geforcenow.com as a fallback</h2>
