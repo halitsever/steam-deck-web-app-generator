@@ -147,6 +147,7 @@ useHead({
       says every Steam game can be streamed between your own computers, with Steam logged in on both. Moonlight and Sunshine take more setup, but they stream any program you add to Sunshine and your whole desktop, so
       games from other launchers work too.
     </p>
+    <p>To stream from a PS5 or PS4 instead of a PC, see the <NuxtLink to="/guides/steam-deck-chiaki">chiaki-ng guide</NuxtLink>.</p>
 
     <h2>Cloud gaming and websites in Game Mode</h2>
     <p>
