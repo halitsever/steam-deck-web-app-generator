@@ -1,7 +1,7 @@
 <template>
   <GuidePage
-    seo-title="How to Use a Web Browser in Steam Deck Game Mode"
-    description="Get a web browser into Steam Deck Game Mode. Add Chrome to Steam as a non-Steam game for general browsing, or give one website its own full-screen launcher."
+    seo-title="Steam Deck Web Browser: How to Open One in Game Mode"
+    description="Steam Deck Game Mode has no browser until you add one. Install Chrome in Desktop Mode, add it to Steam, then open it from your library. Steps inside."
     heading="Use a web browser in Steam Deck Game Mode"
     eyebrow="STEAM DECK WEB BROWSER"
   >
