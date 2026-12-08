@@ -6,6 +6,8 @@ const props = defineProps<{
   eyebrow: string;
   /** ISO date; when set, the guide is marked up as a BlogPosting by its author. */
   published?: string;
+  /** ISO date of the last content update, used for dateModified. */
+  updated?: string;
 }>();
 
 const route = useRoute();
@@ -18,7 +20,9 @@ useSeoMeta({
   ogDescription: props.description,
 });
 
-const publishedLabel = computed(() => (props.published ? new Date(`${props.published}T00:00:00Z`).toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric", timeZone: "UTC" }) : ""));
+const formatDate = (iso?: string) => (iso ? new Date(`${iso}T00:00:00Z`).toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric", timeZone: "UTC" }) : "");
+const publishedLabel = computed(() => formatDate(props.published));
+const updatedLabel = computed(() => formatDate(props.updated));
 
 const site = "https://steam-deck-web-app-generator.vercel.app";
 if (props.published) {
@@ -33,7 +37,7 @@ if (props.published) {
           description: props.description,
           image: `${site}/og.png`,
           datePublished: props.published,
-          dateModified: props.published,
+          dateModified: props.updated ?? props.published,
           inLanguage: "en",
           mainEntityOfPage: site + route.path,
           author: { "@type": "Person", name: "Halit Sever", url: "https://www.halit.org" },
@@ -55,6 +59,9 @@ if (props.published) {
       <h1>{{ heading }}</h1>
       <p v-if="published" class="panel-sub">
         By <a href="https://www.halit.org" rel="author">Halit Sever</a> · <time :datetime="published">{{ publishedLabel }}</time>
+        <template v-if="updated">
+          · Updated <time :datetime="updated">{{ updatedLabel }}</time></template
+        >
       </p>
     </header>
 
