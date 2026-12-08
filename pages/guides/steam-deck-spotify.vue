@@ -91,6 +91,7 @@ useHead({
       <li>To skip a track or pause, press STEAM. Spotify is in the left-hand menu next to the game.</li>
     </ol>
     <p>The game's own music plays on top of Spotify, so turn it down in the game's audio settings if the two clash.</p>
+    <p>Voice chat works the same way: the <NuxtLink to="/guides/steam-deck-discord">Discord on Steam Deck guide</NuxtLink> shows how to stay in a voice channel while you play.</p>
 
     <h2>App or web player?</h2>
     <ul>

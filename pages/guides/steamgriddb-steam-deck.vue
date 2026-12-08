@@ -9,6 +9,10 @@ const faq = [
     a: "Yes, in Desktop Mode. SGDBoop is on Flathub as com.steamgriddb.SGDBoop, which the Discover Software Center installs. On Linux, SteamGridDB says you may need to restart Steam before the new art appears.",
   },
   {
+    q: "Why does SGDBoop say it could not find any non-Steam apps or mods?",
+    a: "In SGDBoop's issue tracker, that error came from a Steam Beta update in July 2026 and was fixed in SGDBoop 1.4.0. Update SGDBoop from Discover, check that the shortcut exists in Steam, then restart Steam.",
+  },
+  {
     q: "Is SteamGridDB made by Valve?",
     a: "No. SteamGridDB states that it is not affiliated with Valve Corporation or the Steam platform. Decky Loader, which runs the SteamGridDB plugin in Game Mode, is also a community project.",
   },
@@ -34,11 +38,12 @@ useHead({
 
 <template>
   <GuidePage
-    seo-title="SteamGridDB on Steam Deck: Boop and the Decky Plugin"
-    description="Give non-Steam shortcuts on Steam Deck real artwork from SteamGridDB, with SGDBoop in Desktop Mode or the Decky Loader plugin in Game Mode, step by step."
+    seo-title="SteamGridDB on Steam Deck: SGDBoop, Decky Plugin and Fixes"
+    description="Add SteamGridDB art to Steam Deck shortcuts with SGDBoop in Desktop Mode or the Decky plugin in Game Mode, and what to do when SGDBoop stops working."
     heading="Custom artwork for Steam Deck shortcuts with SteamGridDB"
     eyebrow="STEAMGRIDDB"
     published="2026-11-28"
+    updated="2026-12-08"
   >
     <p class="guide-lead">
       A website you add with this generator shows up in your library without artwork, under a name like <code>YouTube.sh</code>. SteamGridDB, a community site of game artwork, can turn it into a proper cover with a
@@ -70,6 +75,29 @@ useHead({
       <li>Restart Steam. SteamGridDB notes that on Linux you may need a restart before the art appears, and that icons always need one.</li>
     </ol>
     <p>If nothing changes, SteamGridDB's troubleshooting is to exit Steam completely from its menu and start it again, and to run the test button once more to check the browser still hands links to SGDBoop.</p>
+
+    <h2>When SGDBoop is not working</h2>
+    <p>
+      Many reports in
+      <a href="https://github.com/SteamGridDB/SGDBoop/issues" target="_blank" rel="noreferrer">SGDBoop's issue tracker</a>
+      come down to an old version after a Steam update. Work through these in order:
+    </p>
+    <ul>
+      <li>
+        <strong>Update SGDBoop.</strong> Open Discover in Desktop Mode and install any update for SGDBoop. Version 1.4.1 fixed the case on SteamOS where the test popup opened but the game picker never appeared, after
+        Valve moved a Steam file that SGDBoop reads. The newest release on GitHub is 1.4.4, from October 2026; Flathub can lag a few hours behind a release.
+      </li>
+      <li>
+        <strong>"Could not find any non-Steam apps or mods".</strong> In July 2026 a Steam Beta update caused this error, and SGDBoop 1.4.0 fixed it. On an older SGDBoop, updating fixes it; leaving the Steam Beta in
+        Steam's settings is the other way out.
+      </li>
+      <li><strong>Nothing happens when you click a Boop button.</strong> Run the test button on steamgriddb.com/boop again and allow the browser to open the link with SGDBoop.</li>
+      <li><strong>The art still does not show.</strong> Exit Steam from its menu and start it again. Icons always need this restart.</li>
+    </ul>
+    <p>
+      SGDBoop writes a log file, and the test popup shows where it is. Its README says to set the <code>SGDBOOP_DEBUG</code> environment variable to 1 for more detail; with the Flathub version, run
+      <code>flatpak override --user --env=SGDBOOP_DEBUG=1 com.steamgriddb.SGDBoop</code> in Konsole. Attach that log if you open an issue.
+    </p>
 
     <h2>Option 2: the SteamGridDB plugin for Decky Loader</h2>
     <p>

@@ -2,7 +2,7 @@
 const faq = [
   {
     q: "Can you use Discord on Steam Deck?",
-    a: "Yes. Install the Discord app from the Discover Software Center in Desktop Mode and add it to Steam as a non-Steam game, or open discord.com/app in Chrome. Both run in Game Mode next to a game.",
+    a: "Yes. Install the Discord app from the Discover Software Center in Desktop Mode and add it to Steam as a non-Steam game, or open discord.com/app in Chrome. Both run in Game Mode next to a game. Decky Loader users can also try Deckcord, a community plugin that puts Discord controls in the Quick Access menu.",
   },
   {
     q: "How do I get Discord in Game Mode?",
@@ -14,7 +14,11 @@ const faq = [
   },
   {
     q: "Why does Discord show no game activity on Steam Deck?",
-    a: "Flathub notes that the Discord flatpak runs in a sandbox, and that the sandbox stops Game Activity and Rich Presence from working out of the box.",
+    a: "Flathub notes that the Discord flatpak runs in a sandbox, and that the sandbox stops Game Activity and Rich Presence from working out of the box. The Deckcord plugin lists showing your current game as your playing status.",
+  },
+  {
+    q: "Is there push-to-talk for Discord on Steam Deck?",
+    a: "Deckcord, a Decky Loader plugin, lists push-to-talk on the R5 back button. It is a community project with no official support, so check its README before you install it.",
   },
   {
     q: "Why can't my friends hear me on Discord on a Steam Deck LCD?",
@@ -38,15 +42,16 @@ useHead({
 
 <template>
   <GuidePage
-    seo-title="Discord on Steam Deck: Install It and Use It in Game Mode"
-    description="How to get Discord on Steam Deck: the Discord app from Discover or discord.com in Chrome, adding it to Game Mode, voice chat while gaming, and the mic quirks."
+    seo-title="Discord on Steam Deck: 3 Ways to Use It in Game Mode"
+    description="How to get Discord on Steam Deck: the app from Discover, discord.com in Chrome or the Deckcord plugin, then voice chat in Game Mode and mic fixes."
     heading="How to install Discord on Steam Deck and keep it open while you play"
     eyebrow="DISCORD ON STEAM DECK"
     published="2026-11-28"
+    updated="2026-12-08"
   >
     <p class="guide-lead">
-      Steam Deck does not come with Discord, but there are two ways to add it: the Discord desktop app from the Discover Software Center, or Discord's web app in Chrome. Either one can sit in your Game Mode library and
-      run next to a game, so you can stay in a voice channel while you play.
+      Steam Deck does not come with Discord, but there are three ways to add it: the Discord desktop app from the Discover Software Center, Discord's web app in Chrome, or the Deckcord plugin for Decky Loader. Each one
+      runs in Game Mode next to a game, so you can stay in a voice channel while you play.
     </p>
 
     <h2>Option 1: the Discord app from Discover</h2>
@@ -78,6 +83,27 @@ useHead({
     <p>
       Before you use it for voice, open <code>discord.com/app</code> once in Chrome on the desktop, sign in and join a voice channel so Chrome asks for microphone access. Allow it. The shortcut shares that Chrome
       profile, so it starts signed in and with the permission already given.
+    </p>
+
+    <h2>Option 3: Deckcord, a Decky Loader plugin</h2>
+    <p>
+      Deckcord is a community plugin that runs Discord's web app in the background of Game Mode and adds Discord controls to the Quick Access menu. Its
+      <a href="https://github.com/marios8543/Deckcord" target="_blank" rel="noreferrer">README</a>
+      lists these features:
+    </p>
+    <ul>
+      <li>Mute, deafen, disconnect and the member list of your voice channel, from the Quick Access menu.</li>
+      <li>Push-to-talk on the R5 back button.</li>
+      <li>Your current game shown as your playing status.</li>
+      <li>Notifications for DMs and pings in-game, and one button to post Steam screenshots to a recent channel.</li>
+    </ul>
+    <p>
+      Install Decky Loader first with <a href="https://wiki.deckbrew.xyz/en/user-guide/install" target="_blank" rel="noreferrer">its install guide</a>. Deckcord's README then has you turn on Developer Mode in Decky's
+      general settings and install the plugin from a URL in Decky's Developer page; copy that URL from the README.
+    </p>
+    <p>
+      Know what you add with it. Deckcord injects Vencord, a third-party Discord client mod, before Discord loads, and its author offers no guarantee and no official support. Decky Loader is not a Valve product either:
+      if Game Mode misbehaves after you add plugins, Valve's troubleshooting guide asks you to disable third-party add-ons and test again.
     </p>
 
     <h2>Which one to pick</h2>
@@ -112,7 +138,25 @@ useHead({
         </tr>
       </tbody>
     </table>
-    <p>If you already use Chrome on the Deck for other shortcuts, the web version adds nothing new to install. If you want Discord's own app and its notifications, use the flatpak.</p>
+    <p>
+      If you already use Chrome on the Deck for other shortcuts, the web version adds nothing new to install. If you want Discord's own app and its notifications, use the flatpak. If you already run Decky Loader and want
+      to mute or talk without leaving the game, Deckcord comes closest to a built-in Discord.
+    </p>
+
+    <h2>Controls for Discord in Game Mode</h2>
+    <p>
+      Discord has no controller layout of its own. Press <strong>STEAM + X</strong> for the on-screen keyboard when you type. For a pointer, open the Discord shortcut's controller settings and pick a template that uses
+      the right trackpad as a mouse. Microsoft's and NVIDIA's Steam Deck guides use <strong>Gamepad with Mouse Trackpad</strong> for their browser shortcuts, and the same template suits Discord in either the app or
+      Chrome.
+    </p>
+
+    <h2>Game activity and Rich Presence</h2>
+    <p>Friends see what you play through Discord's Game Activity. On the Deck it depends on the option you picked:</p>
+    <ul>
+      <li><strong>Discord flatpak:</strong> Flathub says the sandbox blocks Game Activity and Rich Presence out of the box.</li>
+      <li><strong>Discord in Chrome:</strong> a browser tab cannot see which game is running.</li>
+      <li><strong>Deckcord:</strong> its README lists showing your current game as your playing status.</li>
+    </ul>
 
     <h2>Voice chat while you play</h2>
     <p>

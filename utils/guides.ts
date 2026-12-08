@@ -64,7 +64,7 @@ export const guides: Guide[] = [
   {
     path: "/guides/steam-deck-discord",
     title: "Discord on Steam Deck",
-    summary: "The Discord app from Discover or discord.com in Chrome, in Game Mode next to your game.",
+    summary: "The Discord app from Discover, discord.com in Chrome or the Deckcord plugin, in Game Mode next to your game.",
   },
   {
     path: "/guides/steam-deck-spotify",
@@ -84,6 +84,6 @@ export const guides: Guide[] = [
   {
     path: "/guides/steamgriddb-steam-deck",
     title: "SteamGridDB artwork on Steam Deck",
-    summary: "Covers and logos for non-Steam shortcuts with SGDBoop or the Decky Loader plugin.",
+    summary: "Covers and logos for non-Steam shortcuts with SGDBoop or the Decky Loader plugin, and fixes when SGDBoop stops working.",
   },
 ];
