@@ -21,6 +21,7 @@ Steam Deck web app generator: a Nuxt app that creates a shortcut script to add a
 
 - [**Create Shortcuts**](#) - Create shortcuts of your favorite websites
 - [**Chrome based**](#) - You just need installed chrome, thats it!
+- [**How it works**](https://www.halit.org/posts/small-web-tools-json-to-excel-steam-deck-watchbear#steam-deck-web-app-generator) - What the generated script and launcher do, and why I made it
 
 <a align="center" >
 <img src="https://halitsever-api.vercel.app/api/installation"/>
