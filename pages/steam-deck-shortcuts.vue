@@ -71,7 +71,7 @@ const groups: Group[] = [
   },
 ];
 
-const description = "The Steam Deck keyboard shortcut is STEAM + X. A printable cheat sheet of the button combos, power holds and desktop mode controls Valve documents.";
+const description = "The Steam Deck keyboard shortcut is STEAM + X, and L2 right-clicks in Desktop Mode. A printable cheat sheet of the button combos Valve documents.";
 
 useSeoMeta({
   title: "Steam Deck Keyboard Shortcut and Button Combos",
@@ -88,6 +88,10 @@ const faq = [
   {
     q: "Why is the Steam Deck keyboard shortcut not working?",
     a: "In Desktop Mode, STEAM + X only works while Steam is running, so start Steam first. Valve's Desktop FAQ also says the desktop keyboard is still being improved and some situations need a physical keyboard and mouse.",
+  },
+  {
+    q: "How do you right-click on Steam Deck?",
+    a: "In Desktop Mode, press L2 or click the left trackpad. R2 or a click of the right trackpad is the left click. In Game Mode, each game or shortcut follows its own controller layout, so right-click is whatever that layout maps it to.",
   },
   {
     q: "How do I see every Steam Deck shortcut?",
@@ -122,7 +126,7 @@ function printSheet() {
           CHEAT SHEET
         </div>
         <h1>Steam Deck shortcuts cheat sheet</h1>
-        <p class="panel-sub">STEAM + X opens the keyboard. Below are the other combos, power holds and desktop controls from Valve's help pages, on one page you can print.</p>
+        <p class="panel-sub">STEAM + X opens the keyboard, and L2 right-clicks on the desktop. Below are the other combos, power holds and desktop controls from Valve's help pages, on one page you can print.</p>
       </header>
 
       <div class="guide-body">
@@ -152,6 +156,16 @@ function printSheet() {
             Source: <a :href="g.source.href" target="_blank" rel="noreferrer">{{ g.source.label }}</a>
           </p>
         </section>
+
+        <h2>How to right-click on Steam Deck</h2>
+        <p>
+          In Desktop Mode, the Deck acts as a mouse. Press <strong>L2</strong> or click the left trackpad to right-click, and press <strong>R2</strong> or click the right trackpad to left-click. Move the pointer with the
+          right trackpad first, then press the trigger. These come from Valve's <a :href="DESKTOP.href" target="_blank" rel="noreferrer">{{ DESKTOP.label }}</a>.
+        </p>
+        <p>
+          In Game Mode there is no fixed right-click. A game or a non-Steam shortcut, such as a browser, uses its own controller layout. Press A on it in your library and select the gamepad icon to see or change what
+          each button does.
+        </p>
 
         <h2>Keyboard shortcut not working?</h2>
         <ul>
