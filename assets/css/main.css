@@ -982,6 +982,7 @@ textarea {
 }
 .guide-table tbody th {
   font-weight: 600;
+  overflow-wrap: normal;
 }
 @media (max-width: 520px) {
   .guide-table th,

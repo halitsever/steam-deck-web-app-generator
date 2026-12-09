@@ -9,7 +9,7 @@ export const guides: Guide[] = [
   {
     path: "/guides/steam-deck-youtube",
     title: "Watch YouTube on Steam Deck in Game Mode",
-    summary: "Add youtube.com to your library as a non-Steam game that opens full screen in Chrome.",
+    summary: "No official app, so add youtube.com as a full-screen Chrome shortcut, or use the VacuumTube TV app.",
   },
   {
     path: "/guides/steam-deck-netflix",
