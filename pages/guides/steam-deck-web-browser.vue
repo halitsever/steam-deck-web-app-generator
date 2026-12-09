@@ -77,8 +77,8 @@ useHead({
 
     <h3>Controls once it is open</h3>
     <p>
-      Valve's FAQ notes that <strong>STEAM + X</strong> brings up the on-screen keyboard while Steam is running, which you need for typing addresses. For a pointer on the trackpad, open the shortcut's controller
-      settings and pick a layout; Microsoft's and NVIDIA's Steam Deck guides use the <strong>Gamepad with Mouse Trackpad</strong> template for their browser shortcuts. The
+      Valve's FAQ notes that <strong>STEAM + X</strong> brings up the on-screen keyboard while Steam is running, which you need for typing addresses. For a pointer on the trackpad, open the shortcut's controller settings
+      and pick a layout; Microsoft's and NVIDIA's Steam Deck guides use the <strong>Gamepad with Mouse Trackpad</strong> template for their browser shortcuts. The
       <NuxtLink to="/steam-deck-shortcuts">shortcuts cheat sheet</NuxtLink> lists the other combos Valve documents, including how to right-click.
     </p>
 
