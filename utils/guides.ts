@@ -24,7 +24,7 @@ export const guides: Guide[] = [
   {
     path: "/guides/steam-deck-geforce-now",
     title: "GeForce NOW on Steam Deck",
-    summary: "NVIDIA's own Steam Deck installer, and the browser shortcut as a fallback.",
+    summary: "Download NVIDIA's Steam Deck app, fix the installer prompt and set up trackpad controls.",
   },
   {
     path: "/guides/steam-deck-amazon-luna",

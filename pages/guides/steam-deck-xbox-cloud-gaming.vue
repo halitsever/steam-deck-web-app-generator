@@ -28,7 +28,8 @@
       If Chrome is already on your Deck and you would rather not install a second browser, the generator can add xbox.com/play to Game Mode as its own non-Steam game. Keep in mind that Microsoft's
       <a href="https://support.xbox.com/help/games-apps/cloud-gaming/supported_browsers" target="_blank" rel="noreferrer">list of supported browsers</a>
       covers Windows, macOS, ChromeOS, Android, iOS and iPadOS but not Linux, so Chrome on SteamOS is outside what Microsoft supports. If the game does not react to the Deck's buttons, switch to the Edge setup above. The
-      <NuxtLink to="/guides/steam-deck-amazon-luna">Amazon Luna guide</NuxtLink> uses the same kind of shortcut for luna.amazon.com.
+      <NuxtLink to="/guides/steam-deck-amazon-luna">Amazon Luna guide</NuxtLink> uses the same kind of shortcut for luna.amazon.com. For NVIDIA's service there is a native app instead: the
+      <NuxtLink to="/guides/steam-deck-geforce-now">GeForce NOW guide</NuxtLink> covers its Steam Deck installer.
     </p>
     <GuideSteps url="https://www.xbox.com/play" name="Xbox Cloud Gaming" />
   </GuidePage>

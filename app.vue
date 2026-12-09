@@ -5,7 +5,7 @@ const route = useRoute();
 const pageUrl = computed(() => site + route.path);
 
 useSeoMeta({
-  title: "Add Websites to Steam Deck Game Mode | Steam Deck Web App Generator",
+  title: "Add Websites to Steam Deck: Web App and Shortcut Generator",
   ogTitle: "Add Websites to Steam Deck Game Mode",
   description,
   ogDescription: description,

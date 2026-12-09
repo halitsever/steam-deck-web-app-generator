@@ -1,40 +1,133 @@
+<script setup lang="ts">
+const faq = [
+  {
+    q: "Is there a GeForce NOW app for Steam Deck?",
+    a: "Yes. NVIDIA makes a GeForce NOW app for Steam Deck. You download its installer in Desktop Mode, and it adds GeForce NOW to your Steam library as a non-Steam game that you launch from Game Mode.",
+  },
+  {
+    q: "Where do I download GeForce NOW for Steam Deck?",
+    a: "Open NVIDIA's download page (gfn.link/download) in Desktop Mode on the Deck. It gives you a file called GeForceNOWSetup.bin. NVIDIA says the app cannot be installed from the web browser and must be downloaded to the device.",
+  },
+  {
+    q: "Why does the GeForce NOW installer ask me to choose an application?",
+    a: "The downloaded file is not marked as executable yet. Right-click GeForceNOWSetup.bin, open Properties, tick Is executable on the Permissions tab and run it again, or run chmod +x GeForceNOWSetup.bin in Konsole from the Downloads folder.",
+  },
+  {
+    q: "How do I use the trackpad as a mouse in GeForce NOW?",
+    a: "While GeForce NOW is open, press STEAM, choose Controller settings and set Current Button Layout to Gamepad with Mouse Trackpad. NVIDIA also suggests setting the right trackpad's Click to Left Mouse Click under Edit Layout, Trackpads.",
+  },
+  {
+    q: "What internet speed does GeForce NOW need on Steam Deck?",
+    a: "NVIDIA lists 15 Mbps for HD at up to 60 FPS and 25 Mbps for 1080p at 60 FPS, with under 80 ms of latency to an NVIDIA data center. It recommends 5 GHz Wi-Fi or a wired connection, which on the Deck means a dock with Ethernet.",
+  },
+  {
+    q: "Why does GeForce NOW look wrong after I dock my Steam Deck?",
+    a: "NVIDIA recommends restarting the GeForce NOW app whenever you switch between handheld and docked play, so the stream picks the right resolution for the screen you are using.",
+  },
+];
+
+useHead({
+  script: [
+    {
+      type: "application/ld+json",
+      innerHTML: JSON.stringify({
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        mainEntity: faq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+      }),
+    },
+  ],
+});
+</script>
+
 <template>
   <GuidePage
-    seo-title="GeForce NOW on Steam Deck: Official App or Browser Shortcut"
-    description="How to get GeForce NOW on Steam Deck. Use NVIDIA's own Steam Deck installer, or add play.geforcenow.com to Game Mode as a Chrome shortcut with this generator."
-    heading="GeForce NOW on Steam Deck"
+    seo-title="GeForce NOW on Steam Deck: Download the App and Set It Up"
+    description="How to download GeForce NOW on Steam Deck: run NVIDIA's installer in Desktop Mode, fix the choose-application prompt, then set up trackpad controls."
+    heading="How to install GeForce NOW on Steam Deck"
     eyebrow="STEAM DECK GEFORCE NOW"
+    published="2026-11-26"
+    updated="2026-12-08"
   >
     <p class="guide-lead">
-      NVIDIA makes a GeForce NOW app for Steam Deck. If you want GeForce NOW on your Deck, install that app first. A browser shortcut made with this generator is a fallback, and this page explains why.
+      Yes, GeForce NOW works on Steam Deck, and NVIDIA makes its own app for it. You download the installer in Desktop Mode, run it once, and GeForce NOW shows up in your Steam library next to your other non-Steam games.
+      A browser shortcut made with this generator is a fallback, and this page explains why.
     </p>
 
-    <h2>Install NVIDIA's GeForce NOW app</h2>
+    <h2>What you need</h2>
+    <ul>
+      <li>
+        A GeForce NOW account. NVIDIA's <a href="https://www.nvidia.com/en-us/geforce-now/system-reqs/" target="_blank" rel="noreferrer">system requirements</a> list Steam Deck among the handhelds the app can be
+        downloaded on.
+      </li>
+      <li>At least 15 Mbps for HD at up to 60 FPS, or 25 Mbps for 1080p at 60 FPS, and under 80 ms of latency to an NVIDIA data center.</li>
+      <li>A wired connection or a 5 GHz Wi-Fi router, which NVIDIA recommends. On the Deck, wired means a dock or USB-C adapter with Ethernet.</li>
+    </ul>
+    <p>Features like 1440p and 90 or 120 FPS streaming need NVIDIA's Ultimate membership and a device that supports them.</p>
+
+    <h2>Download and install the GeForce NOW app</h2>
     <p>
-      NVIDIA's support article
+      These steps follow NVIDIA's support article
       <a href="https://nvidia.custhelp.com/app/answers/detail/a_id/5337" target="_blank" rel="noreferrer">How do I install GeForce NOW on Steam Deck?</a>
-      covers the whole process. In short:
     </p>
     <ol class="guide-steps">
-      <li>Switch to Desktop Mode (STEAM, Power, Switch to Desktop).</li>
-      <li>Open <a href="https://www.nvidia.com/en-us/geforce-now/download/" target="_blank" rel="noreferrer">NVIDIA's download page</a> (gfn.link/download) on the Deck and download the Steam Deck installer.</li>
-      <li>Run the installer from the file manager and follow its prompts. It adds GeForce NOW to your Steam library.</li>
-      <li>Return to Gaming Mode and launch GeForce NOW from the Non-Steam section of your library.</li>
+      <li>Press STEAM, open <strong>Power</strong> and choose <strong>Switch to Desktop</strong>. The <NuxtLink to="/guides/steam-deck-desktop-mode">Desktop Mode guide</NuxtLink> covers the controls.</li>
+      <li>
+        Open <a href="https://www.nvidia.com/en-us/geforce-now/download/" target="_blank" rel="noreferrer">NVIDIA's download page</a> (gfn.link/download) in a browser on the Deck and download the Steam Deck installer.
+      </li>
+      <li>Open the file manager, go to <strong>Downloads</strong>, double-click <code>GeForceNOWSetup.bin</code>, choose <strong>Execute</strong> and follow the installer.</li>
+      <li>Double-click <strong>Return to Gaming Mode</strong> on the desktop.</li>
+      <li>Open your library, go to <strong>Non-Steam</strong> and launch <strong>GeForce NOW</strong>.</li>
     </ol>
-    <p>
-      NVIDIA's article also suggests switching the shortcut's controller layout to Gamepad with Mouse Trackpad if you want to use the trackpad as a mouse, and restarting the app when you move between handheld and docked
-      play.
-    </p>
+
+    <h2>If the installer asks which application to open it with</h2>
+    <p>That prompt means the file is not marked as executable yet. Close the prompt, then either:</p>
+    <ol class="guide-steps">
+      <li>
+        In the file manager, right-click <code>GeForceNOWSetup.bin</code>, open <strong>Properties</strong>, tick <strong>Is executable</strong> on the <strong>Permissions</strong> tab, click OK and double-click the file
+        again.
+      </li>
+      <li>Or open Konsole (see the <NuxtLink to="/guides/steam-deck-terminal">terminal guide</NuxtLink>) and run the installer from there:</li>
+    </ol>
+    <pre class="guide-code"><code>cd ~/Downloads
+chmod +x GeForceNOWSetup.bin
+./GeForceNOWSetup.bin</code></pre>
+    <p>If the install still fails, NVIDIA's advice is to restart the Steam Deck and try again.</p>
+
+    <h2>Set up the controls in Game Mode</h2>
+    <p>NVIDIA's article includes a few tips for playing on the Deck:</p>
+    <ul>
+      <li>
+        <strong>Trackpad as a mouse:</strong> while GeForce NOW is open, press STEAM, choose <strong>NVIDIA GeForce NOW</strong>, then <strong>Controller settings</strong>, and set
+        <strong>Current Button Layout</strong> to <strong>Gamepad with Mouse Trackpad</strong>. Under <strong>Edit Layout</strong>, <strong>Trackpads</strong>, set the right trackpad's <strong>Click</strong> to
+        <strong>Left Mouse Click</strong>.
+      </li>
+      <li><strong>Touch screen:</strong> tapping the screen works as a mouse click.</li>
+      <li><strong>Streaming overlay:</strong> hold the Menu button (the one with three lines) while a game is streaming.</li>
+      <li><strong>Esc key:</strong> press STEAM + D-pad left. The <NuxtLink to="/steam-deck-shortcuts">shortcuts cheat sheet</NuxtLink> lists the other button combos.</li>
+      <li>
+        <strong>External controller not working:</strong> some games accept only one gamepad. Press STEAM, open <strong>Controller settings</strong> from the GeForce NOW menu, choose <strong>Reorder Controllers</strong>
+        and move the built-in controller down.
+      </li>
+      <li><strong>Docking:</strong> restart the GeForce NOW app when you move between handheld and docked play, so it streams at the right resolution.</li>
+    </ul>
+    <p>To give the GeForce NOW shortcut its own artwork in the library, see the <NuxtLink to="/guides/steamgriddb-steam-deck">SteamGridDB guide</NuxtLink>.</p>
 
     <h2>Why not just use the browser?</h2>
     <p>
-      GeForce NOW also runs in a browser at play.geforcenow.com, but NVIDIA's
-      <a href="https://www.nvidia.com/en-us/geforce-now/system-reqs/" target="_blank" rel="noreferrer">system requirements</a>
-      list Chrome on Windows, macOS and Chromebook only. Chrome on SteamOS is not on that list, while the Steam Deck app is. A Chrome shortcut may still help if the app will not install or you want a second way in, but
-      expect the app to be the one NVIDIA supports. Amazon Luna has no Steam Deck app, so the <NuxtLink to="/guides/steam-deck-amazon-luna">Amazon Luna guide</NuxtLink> uses a Chrome shortcut as the main route.
+      GeForce NOW also runs in a browser at play.geforcenow.com, but NVIDIA's system requirements list Chrome on Windows, macOS and Chromebook only. Chrome on SteamOS is not on that list, while the Steam Deck app is. A
+      Chrome shortcut may still help if the app will not install or you want a second way in, but expect the app to be the one NVIDIA supports. Amazon Luna has no Steam Deck app, so the
+      <NuxtLink to="/guides/steam-deck-amazon-luna">Amazon Luna guide</NuxtLink> uses a Chrome shortcut as the main route, and the
+      <NuxtLink to="/guides/steam-deck-xbox-cloud-gaming">Xbox Cloud Gaming guide</NuxtLink> covers Microsoft's Edge setup.
     </p>
 
     <h2>Add play.geforcenow.com as a fallback</h2>
     <GuideSteps url="https://play.geforcenow.com" name="GeForce NOW" />
+
+    <h2>Questions</h2>
+    <template v-for="f in faq" :key="f.q">
+      <h3>{{ f.q }}</h3>
+      <p>{{ f.a }}</p>
+    </template>
   </GuidePage>
 </template>
