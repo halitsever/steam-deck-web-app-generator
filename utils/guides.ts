@@ -19,7 +19,7 @@ export const guides: Guide[] = [
   {
     path: "/guides/steam-deck-xbox-cloud-gaming",
     title: "Xbox Cloud Gaming for Steam Deck",
-    summary: "Microsoft's Edge setup, and when a Chrome shortcut for xbox.com/play is enough.",
+    summary: "Microsoft's Edge setup step by step, the cloud playtime you need, and fixes for buttons that do not respond.",
   },
   {
     path: "/guides/steam-deck-geforce-now",
