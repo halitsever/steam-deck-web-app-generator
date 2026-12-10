@@ -9,6 +9,10 @@ const faq = [
     a: "Yes. Valve says you can run a desktop app at the same time as a game and names listening to music as an example. Start Spotify, press play, then launch the game from your library.",
   },
   {
+    q: "Is there a Spotify plugin for Steam Deck?",
+    a: "Not an official one. With Decky Loader, the MusicControl plugin from Decky's store controls the Spotify app from the Quick Access menu, and the community plugin Deckify plays Spotify itself as a Spotify Connect device. Deckify needs Spotify Premium.",
+  },
+  {
     q: "Is the Spotify app on Discover made by Spotify?",
     a: "No. Flathub labels the Spotify flatpak a community-provided package that is not verified by, affiliated with or supported by Spotify. Spotify also says on its own Linux page that Linux is not a platform it actively supports.",
   },
@@ -34,15 +38,16 @@ useHead({
 
 <template>
   <GuidePage
-    seo-title="Spotify on Steam Deck: Music While You Play in Game Mode"
-    description="How to get Spotify on Steam Deck, as the app from Discover or the web player in Chrome, add it to Game Mode and keep music playing while you play a game."
+    seo-title="Spotify on Steam Deck: App, Web Player and Decky Plugins"
+    description="Get Spotify on Steam Deck with the Discover app, the web player in Chrome or a Decky plugin, add it to Game Mode and keep music playing while you game."
     heading="Listen to Spotify on Steam Deck while you play"
     eyebrow="SPOTIFY ON STEAM DECK"
     published="2026-11-28"
+    updated="2026-12-10"
   >
     <p class="guide-lead">
       There is no Spotify button in Game Mode, but Spotify runs on the Deck in two ways: as a Linux app from the Discover Software Center, or as Spotify's web player in Chrome. Once either is in your library, you can
-      start a playlist, launch a game and keep the music going.
+      start a playlist, launch a game and keep the music going. If you use Decky Loader, a plugin can add Spotify controls to the Quick Access menu as well.
     </p>
 
     <h2>Option 1: the Spotify app from Discover</h2>
@@ -79,6 +84,25 @@ useHead({
       set <strong>Protected content IDs</strong> to Allow or Default. Do it once in Chrome on the desktop; the shortcut uses the same Chrome profile, so it keeps the setting and your login.
     </p>
 
+    <h2>Option 3: Decky Loader plugins</h2>
+    <p>
+      Decky Loader is a community plugin loader that adds extra panels to the Quick Access menu, the one behind the <strong>...</strong> button. Install it with
+      <a href="https://wiki.deckbrew.xyz/en/user-guide/install" target="_blank" rel="noreferrer">its install guide</a>. It is not a Valve product, so a SteamOS update can break it until it is updated. Two plugins cover
+      Spotify:
+    </p>
+    <ul>
+      <li>
+        <a href="https://github.com/martinpl/MusicControl" target="_blank" rel="noreferrer">MusicControl</a>
+        is in Decky's plugin store and controls any player that supports the standard Linux media controls, the Spotify flatpak included. Start Spotify from Game Mode, not the desktop, and leave it running. It then shows
+        up in the plugin, so you can pause or skip from Quick Access without leaving the game.
+      </li>
+      <li>
+        <a href="https://github.com/adv-inn/Deckify" target="_blank" rel="noreferrer">Deckify</a>
+        plays Spotify on its own. It uses librespot, an open-source Spotify client, to turn the Deck into a Spotify Connect device you control from Quick Access or from your phone. It is not in the plugin store: its
+        README installs it with a script. It needs Spotify Premium, because librespot only works with Premium accounts, and you register your own app at developer.spotify.com to get the Client ID its login asks for.
+      </li>
+    </ul>
+
     <h2>Music while you play</h2>
     <p>
       Valve's
@@ -93,12 +117,13 @@ useHead({
     <p>The game's own music plays on top of Spotify, so turn it down in the game's audio settings if the two clash.</p>
     <p>Voice chat works the same way: the <NuxtLink to="/guides/steam-deck-discord">Discord on Steam Deck guide</NuxtLink> shows how to stay in a voice channel while you play.</p>
 
-    <h2>App or web player?</h2>
+    <h2>App, web player or plugin?</h2>
     <ul>
       <li><strong>The app</strong> is one install from Discover and opens like any desktop program, but it is a community package of a client Spotify does not actively support on Linux.</li>
       <li><strong>The web player</strong> is on Spotify's supported browser list, needs Chrome plus one setting, and opens full screen without tabs or an address bar.</li>
+      <li><strong>MusicControl</strong> adds controls for the app to Quick Access; <strong>Deckify</strong> replaces the app with its own player but needs Premium and a developer app of your own.</li>
     </ul>
-    <p>Both play the same account. If one of them misbehaves after an update, the other is a quick fallback.</p>
+    <p>They all play the same account, so if one misbehaves after an update, another is a quick fallback.</p>
 
     <h2>Questions</h2>
     <template v-for="f in faq" :key="f.q">

@@ -39,7 +39,7 @@ export const guides: Guide[] = [
   {
     path: "/guides/add-non-steam-game",
     title: "Add non-Steam games to Steam and Steam Deck",
-    summary: "Valve's steps for the Steam client on any PC and for Steam Deck, and how the generator adds a website.",
+    summary: "Valve's steps for any PC and Steam Deck, plus fixes for missing games, Windows .exe files with Proton, and Epic or GOG games.",
   },
   {
     path: "/guides/steam-deck-moonlight",
@@ -69,7 +69,7 @@ export const guides: Guide[] = [
   {
     path: "/guides/steam-deck-spotify",
     title: "Spotify on Steam Deck",
-    summary: "The Spotify app or the web player in Chrome, and keeping music on while you play.",
+    summary: "The Spotify app, the web player in Chrome or a Decky plugin, and keeping music on while you play.",
   },
   {
     path: "/guides/steam-deck-sudo-password",
