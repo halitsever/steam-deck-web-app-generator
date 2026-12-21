@@ -1,7 +1,7 @@
 <template>
   <GuidePage
     seo-title="How to Watch Netflix on Steam Deck in Game Mode"
-    description="Add Netflix to Steam Deck Game Mode as a non-Steam game that opens in Chrome. Step-by-step setup, plus what Netflix says about Chrome on Linux and video quality."
+    description="Add Netflix to Steam Deck Game Mode as a non-Steam game that opens in Chrome. Setup steps, plus what Netflix says about Chrome on Linux and video quality."
     heading="Add Netflix to Steam Deck Game Mode as a non-Steam game"
     eyebrow="STEAM DECK NETFLIX"
   >
