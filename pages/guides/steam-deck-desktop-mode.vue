@@ -50,22 +50,20 @@ useHead({
     updated="2026-12-22"
   >
     <p class="guide-lead">
-      To exit Desktop Mode on Steam Deck, double-click <strong>Return to Gaming Mode</strong> on the desktop. If that shortcut is gone, log out or restart from the application launcher; the Deck comes back in Gaming
-      Mode either way. Desktop Mode is the full Linux desktop under the Steam interface, where you install apps, manage files and run scripts.
+      To exit Desktop Mode on Steam Deck, double-click <strong>Return to Gaming Mode</strong> on the desktop. If that shortcut is gone, log out or restart from the application launcher; the Deck comes back in Gaming Mode
+      either way. Desktop Mode is the full Linux desktop under the Steam interface, where you install apps, manage files and run scripts.
     </p>
 
     <h2>How to exit Desktop Mode</h2>
     <p>Valve's Desktop FAQ gives two ways back, and a restart works as a third:</p>
     <ol class="guide-steps">
-      <li>
-        <strong>Return to Gaming Mode.</strong> Double-click the shortcut of that name on the desktop. Move the pointer with the right trackpad and click with R2, or double-tap it on the touchscreen.
-      </li>
+      <li><strong>Return to Gaming Mode.</strong> Double-click the shortcut of that name on the desktop. Move the pointer with the right trackpad and click with R2, or double-tap it on the touchscreen.</li>
       <li><strong>Log out.</strong> Open the application launcher at the left end of the taskbar and choose Log Out. Ending the desktop session drops you back into Gaming Mode.</li>
       <li><strong>Restart.</strong> Choose Restart in the same launcher. The Deck boots into Gaming Mode, as it always does.</li>
     </ol>
     <p>
-      If the screen or pointer does not respond at all, hold the power button until the Deck turns off, then turn it back on. It starts in Gaming Mode. Use this only as a last resort, because unsaved work in open
-      desktop apps is lost.
+      If the screen or pointer does not respond at all, hold the power button until the Deck turns off, then turn it back on. It starts in Gaming Mode. Use this only as a last resort, because unsaved work in open desktop
+      apps is lost.
     </p>
 
     <h2>How to switch to Desktop Mode</h2>
