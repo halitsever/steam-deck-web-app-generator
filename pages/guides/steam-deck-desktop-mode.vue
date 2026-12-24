@@ -5,8 +5,12 @@ const faq = [
     a: "Press the STEAM button, open Power and choose Switch to Desktop. The Deck restarts the session into the KDE Plasma desktop.",
   },
   {
-    q: "How do I exit Desktop Mode?",
-    a: "Double-click Return to Gaming Mode on the desktop. Valve's Desktop FAQ says you can also log off through the system menus to get back.",
+    q: "How do I exit Desktop Mode on Steam Deck?",
+    a: "Double-click Return to Gaming Mode on the desktop. Valve's Desktop FAQ says you can also log off through the system menus to get back, and a restart boots the Deck into Gaming Mode again.",
+  },
+  {
+    q: "What if Return to Gaming Mode is missing from the desktop?",
+    a: "Open the application launcher at the left end of the taskbar and log out, or restart the Deck from the same menu. Both end the desktop session and bring back Gaming Mode.",
   },
   {
     q: "How do I right-click in Steam Deck Desktop Mode?",
@@ -38,15 +42,28 @@ useHead({
 
 <template>
   <GuidePage
-    seo-title="Steam Deck Desktop Mode: How to Switch, Use and Exit"
-    description="How to switch to Steam Deck Desktop Mode and back, use the trackpads, keyboard and right-click, install apps with Discover, and keep them safe from updates."
-    heading="How to get into Desktop Mode on Steam Deck, and back out"
+    seo-title="Steam Deck Desktop Mode: How to Exit, Switch and Right-Click"
+    description="Exit Steam Deck Desktop Mode with Return to Gaming Mode, a log out or a restart. Also how to switch to it, right-click with L2 and open the keyboard."
+    heading="How to exit Desktop Mode on Steam Deck, and how to get in"
     eyebrow="STEAM DECK DESKTOP MODE"
     published="2026-11-28"
+    updated="2026-12-22"
   >
     <p class="guide-lead">
-      Game Mode is the Steam interface the Deck boots into. Desktop Mode is the full Linux desktop underneath it, where you install apps, manage files and run scripts. Valve's own help pages cover how to get there and
-      back, and this guide puts those steps in one place.
+      To exit Desktop Mode on Steam Deck, double-click <strong>Return to Gaming Mode</strong> on the desktop. If that shortcut is gone, log out or restart from the application launcher; the Deck comes back in Gaming Mode
+      either way. Desktop Mode is the full Linux desktop under the Steam interface, where you install apps, manage files and run scripts.
+    </p>
+
+    <h2>How to exit Desktop Mode</h2>
+    <p>Valve's Desktop FAQ gives two ways back, and a restart works as a third:</p>
+    <ol class="guide-steps">
+      <li><strong>Return to Gaming Mode.</strong> Double-click the shortcut of that name on the desktop. Move the pointer with the right trackpad and click with R2, or double-tap it on the touchscreen.</li>
+      <li><strong>Log out.</strong> Open the application launcher at the left end of the taskbar and choose Log Out. Ending the desktop session drops you back into Gaming Mode.</li>
+      <li><strong>Restart.</strong> Choose Restart in the same launcher. The Deck boots into Gaming Mode, as it always does.</li>
+    </ol>
+    <p>
+      If the screen or pointer does not respond at all, hold the power button until the Deck turns off, then turn it back on. It starts in Gaming Mode. Use this only as a last resort, because unsaved work in open desktop
+      apps is lost.
     </p>
 
     <h2>How to switch to Desktop Mode</h2>
@@ -62,7 +79,7 @@ useHead({
       install has to support that distribution.
     </p>
 
-    <h2>Controls on the desktop</h2>
+    <h2>How to right-click and type in Desktop Mode</h2>
     <p>Without a mouse and keyboard, the controller stands in for both. From Valve's guides:</p>
     <ul>
       <li><strong>Right trackpad</strong> moves the pointer.</li>
@@ -76,12 +93,6 @@ useHead({
       says the desktop keyboard is still being improved and that you may need to plug in a physical keyboard and mouse now and then. A Bluetooth keyboard pairs from Settings, Bluetooth. The same FAQ says desktop apps and
       games get the Deck's controls when Steam is running, so leave Steam open while you work. Every combo is on the
       <NuxtLink to="/steam-deck-shortcuts">Steam Deck shortcuts cheat sheet</NuxtLink>.
-    </p>
-
-    <h2>How to exit Desktop Mode</h2>
-    <p>
-      Double-click <strong>Return to Gaming Mode</strong>, the shortcut on the desktop. The Deck goes back to the normal Steam interface. If the shortcut is gone, Valve's FAQ says logging off through the system menus
-      also brings you back.
     </p>
 
     <h2>Installing apps in Desktop Mode</h2>
