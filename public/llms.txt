@@ -14,7 +14,7 @@ Enter an app name and a URL, download the generated .sh file, then in Desktop Mo
 - [All guides](https://steam-deck-web-app-generator.vercel.app/guides): index of the Steam Deck Game Mode guides
 - [YouTube on Steam Deck](https://steam-deck-web-app-generator.vercel.app/guides/steam-deck-youtube): no official app; add youtube.com to Game Mode as a Chrome shortcut, or use VacuumTube for the TV interface
 - [Netflix on Steam Deck](https://steam-deck-web-app-generator.vercel.app/guides/steam-deck-netflix): Netflix shortcut setup and Netflix's own notes on Chrome for Linux
-- [Xbox Cloud Gaming for Steam Deck](https://steam-deck-web-app-generator.vercel.app/guides/steam-deck-xbox-cloud-gaming): Microsoft's Edge setup and the Chrome shortcut alternative
+- [Xbox Cloud Gaming for Steam Deck](https://steam-deck-web-app-generator.vercel.app/guides/steam-deck-xbox-cloud-gaming): Microsoft's Edge setup step by step, cloud playtime and internet requirements, troubleshooting, and the Chrome shortcut alternative
 - [GeForce NOW on Steam Deck](https://steam-deck-web-app-generator.vercel.app/guides/steam-deck-geforce-now): download and install NVIDIA's Steam Deck app, fix the installer prompt, set up trackpad controls; a browser shortcut as fallback
 - [Amazon Luna on Steam Deck](https://steam-deck-web-app-generator.vercel.app/guides/steam-deck-amazon-luna): luna.amazon.com as a Chrome shortcut in Game Mode, with Amazon's browser, country and controller support
 - [Web browser in Game Mode](https://steam-deck-web-app-generator.vercel.app/guides/steam-deck-web-browser): add Chrome itself or a single site to the library
