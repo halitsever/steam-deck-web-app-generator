@@ -17,6 +17,22 @@ const faq = [
     a: "In Game Mode, under the Non-Steam tab of your library. They launch like any other game.",
   },
   {
+    q: "Why is my game missing from the Add a Non-Steam Game window on Steam Deck?",
+    a: "The list only shows installed desktop apps. Click Browse, and if the file still does not show, change the file type filter at the bottom of the file window to All Files. A Windows .exe or a downloaded AppImage is not an installed app, so it only appears this way.",
+  },
+  {
+    q: "How do I run a Windows .exe as a non-Steam game on Steam Deck?",
+    a: "Add the .exe with Browse, then in Game Mode open the game's Properties, go to Compatibility and tick Force the use of a specific Steam Play compatibility tool. Pick a Proton version and press Play.",
+  },
+  {
+    q: "Can I add Fortnite as a non-Steam game on Steam Deck?",
+    a: "Not yet. Epic brought Fortnite to Linux in beta in December 2026, but its FAQ says Steam Deck and Steam Machine lack the Secure Boot support its new anti-cheat needs. Fortnite is on Xbox Cloud Gaming and GeForce NOW, and both run on the Deck.",
+  },
+  {
+    q: "Does this work on the Steam Machine?",
+    a: "Yes. Valve's Desktop FAQ covers Steam Deck and Steam Machine together: both switch to the same desktop, and apps added there show up under Non-Steam in the library.",
+  },
+  {
     q: "Can I add a website as a non-Steam game?",
     a: "Not directly, because a website is not a program in the list. This generator writes a small launcher that opens the site in Chrome and adds that launcher to Steam for you.",
   },
@@ -39,13 +55,20 @@ useHead({
 <template>
   <GuidePage
     seo-title="How to Add Non-Steam Games to Steam and Steam Deck"
-    description="How to add non-Steam games to Steam on Windows, Mac or Linux and on Steam Deck, using Valve's steps, plus how to add a website as a non-Steam game."
+    description="Add non-Steam games to Steam or Steam Deck with Valve's steps, plus fixes for a game missing from the list, Windows .exe files, Proton and Epic or GOG games."
     heading="Add a non-Steam game to Steam or Steam Deck"
     eyebrow="ADD NON-STEAM GAME"
+    published="2026-11-28"
+    updated="2026-12-10"
   >
     <p class="guide-lead">
       A non-Steam game is any program you add to your Steam library yourself instead of buying it on Steam. It can be a game from another store, an emulator, an app, a browser or a script. Once added, it launches from
       your library like any other game.
+    </p>
+    <p>
+      The short answer: open the Steam desktop client, click <strong>Add a Game</strong> in the lower left corner, choose <strong>Add a Non-Steam Game</strong>, tick the program and click
+      <strong>Add Selected Programs</strong>. On Steam Deck you do this in Desktop Mode, then go back to Game Mode and find the game under <strong>Non-Steam</strong>. The sections below cover the cases where it is not
+      that simple.
     </p>
 
     <h2>How to add a non-Steam game to Steam on Windows, Mac or Linux</h2>
@@ -103,9 +126,52 @@ useHead({
       <li>Select <strong>Return to Gaming Mode</strong>. The app shows up in your library under the <strong>Non-Steam</strong> tab.</li>
     </ol>
     <p>
-      In Desktop Mode you can also right-click a program or script in the Dolphin file manager and choose <strong>Add to Steam</strong>. If the app you want is a browser, the
+      Valve writes the same FAQ for the Steam Machine, so these steps work there too. In Desktop Mode you can also right-click a program or script in the Dolphin file manager and choose <strong>Add to Steam</strong>. If
+      that shortcut does not start, remove it and add the file again through the Steam client, where you can check its Target in Properties. If the app you want is a browser, the
       <NuxtLink to="/guides/install-chrome-steam-deck">Chrome on Steam Deck guide</NuxtLink> walks through that case. For Moonlight, the app that streams games from your PC, see the
       <NuxtLink to="/guides/steam-deck-moonlight">Moonlight on Steam Deck guide</NuxtLink>.
+    </p>
+
+    <h3>When the game is not in the list on Steam Deck</h3>
+    <p>
+      The list in the Add a Non-Steam Game window only shows apps installed on the desktop, such as the ones from Discover. A game you unpacked yourself, a Windows <code>.exe</code> or an AppImage is not one of them.
+      Click <strong>Browse</strong> and go to its folder. If the file is still missing, the file window is filtered to application entries: change the file type filter at the bottom of that window to
+      <strong>All Files</strong>, select the file, click <strong>Open</strong> and then <strong>Add Selected Programs</strong>.
+    </p>
+    <p>
+      A downloaded AppImage or Linux game file also has to be marked as a program before it starts. In the Dolphin file manager, right-click it, open <strong>Properties</strong> and tick <strong>Is executable</strong> on
+      the <strong>Permissions</strong> tab, or run <code>chmod +x</code> on it in the <NuxtLink to="/guides/steam-deck-terminal">terminal</NuxtLink>.
+    </p>
+
+    <h3>Windows games (.exe) on Steam Deck: turn on Proton</h3>
+    <p>SteamOS is Linux, so a Windows game added as a non-Steam game needs Proton, the compatibility layer Steam uses for Windows games:</p>
+    <ol class="guide-steps">
+      <li>Add the game's <code>.exe</code> as above, with the file type filter set to <strong>All Files</strong>.</li>
+      <li>Back in Game Mode, select the game in the <strong>Non-Steam</strong> tab, press the gear button and open <strong>Properties</strong>.</li>
+      <li>Under <strong>Compatibility</strong>, tick <strong>Force the use of a specific Steam Play compatibility tool</strong> and pick a Proton version.</li>
+      <li>Press <strong>Play</strong>. The first start takes longer while Proton sets up the game's own Windows folder.</li>
+    </ol>
+    <p>
+      If the <code>.exe</code> is an installer rather than the game, the steps are the same, but the installer puts the game inside that Windows folder: Proton keeps one per shortcut under
+      <code>~/.local/share/Steam/steamapps/compatdata/</code>, with the game's files in <code>pfx/drive_c</code>. When the installer finishes, add the installed game's <code>.exe</code> from there as a new non-Steam
+      game, turn on Proton for it the same way, and remove the installer shortcut.
+    </p>
+
+    <h3>Epic, GOG and Amazon games on Steam Deck</h3>
+    <p>
+      The Epic Games Store, GOG Galaxy and Amazon Games have no Linux apps. The usual route on the Deck is
+      <a href="https://flathub.org/apps/com.heroicgameslauncher.hgl" target="_blank" rel="noreferrer">Heroic Games Launcher</a>, an open-source launcher in Discover that logs in to those three stores, installs games and
+      runs them with Wine or Proton. Heroic can add an installed game to Steam for you; restart Steam afterwards so the shortcut appears.
+    </p>
+    <p>
+      Games with anti-cheat may still refuse to start. Fortnite is the common case: Epic
+      <a href="https://onlineservices.epicgames.com/news/eac-linux-v2-brings-fortnite-to-linux-in-beta" target="_blank" rel="noreferrer">brought it to Linux in beta</a> on December 2, 2026, but says Steam Deck and Steam
+      Machine do not support the Secure Boot features its anti-cheat relies on. A cloud service runs such a game on a remote PC instead: Fortnite is on
+      <NuxtLink to="/guides/steam-deck-xbox-cloud-gaming">Xbox Cloud Gaming</NuxtLink> and <NuxtLink to="/guides/steam-deck-geforce-now">GeForce NOW</NuxtLink>.
+    </p>
+    <p>
+      To play a game installed on your PC rather than on the Deck, stream it: the <NuxtLink to="/guides/steam-deck-moonlight">Moonlight guide</NuxtLink> covers streaming any PC game to the Deck and adding the stream to
+      Game Mode.
     </p>
 
     <h2>Add a website as a non-Steam game</h2>
