@@ -2,6 +2,8 @@
 useSeoMeta({
   title: "Support Steam Deck Web App Generator",
   ogTitle: "Support Steam Deck Web App Generator",
+  description: "Steam Deck Web App Generator is free and open source. Support its maintainer on GitHub Sponsors or give the project a star on GitHub.",
+  ogDescription: "Steam Deck Web App Generator is free and open source. Ways to support the project and its maintainer.",
 });
 </script>
 
