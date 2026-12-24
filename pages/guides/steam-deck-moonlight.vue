@@ -34,16 +34,16 @@ useHead({
 
 <template>
   <GuidePage
-    seo-title="Moonlight on Steam Deck: Stream PC Games with Sunshine"
-    description="Set up Moonlight on Steam Deck: install it from Discover, add it to Game Mode, pair it with Sunshine on your PC and stream games or the whole desktop."
-    heading="How to set up Moonlight on Steam Deck"
+    seo-title="Moonlight on Steam Deck: Setup, Best Settings and Fixes"
+    description="Set up Moonlight and Sunshine on Steam Deck, pick the best settings for LCD and OLED, and fix a black screen, black bars, stutter and double input."
+    heading="Moonlight on Steam Deck: how to set it up and which settings to use"
     eyebrow="STEAM DECK MOONLIGHT"
     published="2026-11-30"
+    updated="2026-12-24"
   >
     <p class="guide-lead">
       <a href="https://moonlight-stream.org/" target="_blank" rel="noreferrer">Moonlight</a> is an open-source app that streams games from your PC to another device. The PC runs a host app such as Sunshine, and the Steam
-      Deck runs Moonlight. Games run on the PC's hardware and you play them on the Deck. Below are the steps from Moonlight's and Sunshine's own docs, plus the Steam Deck part: installing Moonlight in Desktop Mode and
-      adding it to Game Mode.
+      Deck runs Moonlight. Games run on the PC's hardware and you play them on the Deck. Below are the setup steps, the settings that fit the Deck's screen, and fixes for the problems Steam Deck owners report most.
     </p>
 
     <h2>What you need</h2>
@@ -100,11 +100,6 @@ useHead({
       <li>On the PC, Sunshine shows a pairing notification that takes you to its PIN page. Type the PIN from the Deck there and submit it.</li>
       <li>The PC is now paired. Select it to see its apps, then pick <strong>Desktop</strong> or a game to start streaming.</li>
     </ol>
-    <p>
-      If pairing fails after you submit the PIN, Moonlight keeps a
-      <a href="https://github.com/moonlight-stream/moonlight-docs/wiki/Troubleshooting" target="_blank" rel="noreferrer">troubleshooting page</a>.
-    </p>
-
     <h2>Step 5: play from Game Mode</h2>
     <ol class="guide-steps">
       <li>Double-click <strong>Return to Gaming Mode</strong> on the desktop.</li>
@@ -115,6 +110,96 @@ useHead({
         the PC.
       </li>
     </ol>
+
+    <h2>Best Moonlight settings for Steam Deck</h2>
+    <p>Moonlight's settings open from the gear icon on its main screen. These values fit the Deck's own screen. A TV or monitor on a dock needs its own resolution instead.</p>
+    <table class="guide-table">
+      <thead>
+        <tr>
+          <th scope="col">Setting</th>
+          <th scope="col">Start with</th>
+          <th scope="col">Why</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th scope="row">Resolution</th>
+          <td>Native (1280x800)</td>
+          <td>The Deck's screen is 16:10. A 720p or 1080p stream is 16:9 and leaves black bars at the top and bottom.</td>
+        </tr>
+        <tr>
+          <th scope="row">FPS</th>
+          <td>60 on the LCD model, 90 on the OLED</td>
+          <td>That is each screen's refresh rate. Enter 90 as a custom frame rate if it is not in the list.</td>
+        </tr>
+        <tr>
+          <th scope="row">Video bitrate</th>
+          <td>The default</td>
+          <td>Lower it when the picture stutters or breaks up. Raise it when the network has room and dark scenes look blocky.</td>
+        </tr>
+        <tr>
+          <th scope="row">V-Sync and frame pacing</th>
+          <td>On</td>
+          <td>Smoother picture, slightly more delay. Turn both off to compare if a fast game feels late.</td>
+        </tr>
+        <tr>
+          <th scope="row">Video codec and decoder</th>
+          <td>Automatic</td>
+          <td>Moonlight recommends this for both. Change them only while testing a problem.</td>
+        </tr>
+        <tr>
+          <th scope="row">HDR</th>
+          <td>On for the OLED with an HDR game, else off</td>
+          <td>The LCD screen has no HDR. The PC also needs an HDR display, or an adapter that acts like one.</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>Set the PC or the game to 1280x800 too. If its monitor is 16:9 and stays that way, the bars come back inside the stream.</p>
+
+    <h2>Moonlight problems on Steam Deck and how to fix them</h2>
+
+    <h3>Black screen after the stream starts</h3>
+    <p>
+      Check that the PC's monitor is on and connected to its graphics card. Without a monitor, Moonlight's
+      <a href="https://github.com/moonlight-stream/moonlight-docs/wiki/Troubleshooting#no-video-black-screen" target="_blank" rel="noreferrer">troubleshooting page</a> suggests a headless HDMI dongle. If one game stays
+      black, stream <strong>Desktop</strong> and start the game from there. If Moonlight says it received no video from the host, try another Wi-Fi band or a wired dock: in
+      <a href="https://github.com/moonlight-stream/moonlight-qt/issues/818" target="_blank" rel="noreferrer">one Steam Deck report</a> the same setup worked over Ethernet and 2.4 GHz but not on that router's 5 GHz
+      network.
+    </p>
+
+    <h3>Black bars on all sides or a blurry picture</h3>
+    <p>
+      Look at <strong>Maximum Game Resolution</strong> in the Display section of the Deck's settings and set it back to <strong>Default</strong>. People often raise it for a TV, and it then breaks Moonlight's scaling on
+      the Deck's own screen. The sign, from <a href="https://github.com/moonlight-stream/moonlight-qt/issues/1405" target="_blank" rel="noreferrer">the report that found it</a>: Moonlight's resolution list no longer
+      shows the Native (1280x800) entry.
+    </p>
+
+    <h3>Stutter that starts after a few minutes</h3>
+    <p>
+      Several OLED owners <a href="https://github.com/moonlight-stream/moonlight-qt/issues/1152" target="_blank" rel="noreferrer">describe the same thing</a>: the stream turns choppy after about ten minutes and is fine
+      again once they open the Steam menu, go to the Wi-Fi settings and return to the game. There is no fix from Moonlight for it yet. For stutter from the first second, use 5 GHz Wi-Fi, wire the PC to the router and
+      lower the bitrate.
+    </p>
+
+    <h3>Double input: every button counts twice</h3>
+    <p>
+      This happens when the PC's own Steam also translates the streamed controller, so a stick moves the mouse and the character together. On the PC, open Steam, then Settings, then Controller, and turn off the Xbox
+      controller support options. That <a href="https://github.com/moonlight-stream/moonlight-qt/issues/936" target="_blank" rel="noreferrer">solved it</a> for the person who reported it.
+    </p>
+
+    <h3>Controller not working in the game</h3>
+    <p>
+      If the controller works in Steam on the PC but not in the game, Sunshine's
+      <a href="https://docs.lizardbyte.dev/projects/sunshine/latest/md_docs_2troubleshooting.html" target="_blank" rel="noreferrer">troubleshooting page</a> suggests changing those same Xbox and PlayStation options, and
+      unplugging other controllers from the PC so the Deck becomes the first one. A reboot after installing Sunshine is needed for controller emulation on some PCs. On the Deck, use a gamepad layout for the Moonlight
+      shortcut, not a keyboard and mouse one.
+    </p>
+
+    <h3>Touchscreen taps land in the wrong place</h3>
+    <p>
+      In Game Mode the Flatpak version can send every tap to the bottom right corner. The bug is <a href="https://github.com/moonlight-stream/moonlight-qt/issues/1199" target="_blank" rel="noreferrer">still open</a>.
+      People there report that touch works when Moonlight runs in Desktop Mode.
+    </p>
 
     <h2>Launch one PC game straight from your library</h2>
     <p>

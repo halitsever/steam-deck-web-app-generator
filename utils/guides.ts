@@ -44,7 +44,7 @@ export const guides: Guide[] = [
   {
     path: "/guides/steam-deck-moonlight",
     title: "Moonlight on Steam Deck",
-    summary: "Install Moonlight from Discover, add it to Game Mode and pair it with Sunshine to stream games from your PC.",
+    summary: "Stream games from your PC with Sunshine: setup, the best settings for LCD and OLED, and fixes for a black screen or double input.",
   },
   {
     path: "/guides/steam-deck-chiaki",

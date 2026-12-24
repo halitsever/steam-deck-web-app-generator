@@ -972,7 +972,7 @@ textarea {
   vertical-align: top;
   padding: 10px 12px;
   border-bottom: 1px solid var(--line-strong);
-  overflow-wrap: anywhere;
+  overflow-wrap: break-word;
 }
 .guide-table thead th {
   font-size: 12px;
