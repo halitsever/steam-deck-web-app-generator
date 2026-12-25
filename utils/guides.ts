@@ -91,4 +91,9 @@ export const guides: Guide[] = [
     title: "SteamGridDB artwork on Steam Deck",
     summary: "Covers and logos for non-Steam shortcuts with SGDBoop or the Decky Loader plugin, and fixes when SGDBoop stops working.",
   },
+  {
+    path: "/guides/steam-deck-not-turning-on",
+    title: "Steam Deck not turning on or stuck on the logo",
+    summary: "Pick what you see and get the steps for LCD or OLED: force restart, previous SteamOS version, BIOS reset and USB repair.",
+  },
 ];

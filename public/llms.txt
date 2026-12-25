@@ -29,6 +29,7 @@ Enter an app name and a URL, download the generated .sh file, then in Desktop Mo
 - [Steam Deck sudo password](https://steam-deck-web-app-generator.vercel.app/guides/steam-deck-sudo-password): no default password, setting one with passwd, and what Valve offers if it is forgotten
 - [Open the terminal on Steam Deck](https://steam-deck-web-app-generator.vercel.app/guides/steam-deck-terminal): Konsole in Desktop Mode, typing with STEAM + X and running a .sh file
 - [SteamGridDB artwork on Steam Deck](https://steam-deck-web-app-generator.vercel.app/guides/steamgriddb-steam-deck): custom artwork for non-Steam shortcuts with SGDBoop or the Decky Loader plugin, and SGDBoop troubleshooting
+- [Steam Deck not turning on or stuck on the logo](https://steam-deck-web-app-generator.vercel.app/guides/steam-deck-not-turning-on): steps by symptom for LCD and OLED, boot button combos, charging light meanings, the previous SteamOS version and USB repair
 - [Steam Deck shortcuts](https://steam-deck-web-app-generator.vercel.app/steam-deck-shortcuts): printable cheat sheet of the button combos, right-click and desktop controls Valve documents
 
 ## Optional
