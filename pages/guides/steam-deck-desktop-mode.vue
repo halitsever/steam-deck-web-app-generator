@@ -85,7 +85,7 @@ useHead({
       <li><strong>Right trackpad</strong> moves the pointer.</li>
       <li><strong>R2</strong>, or a click on the right trackpad, is a left click.</li>
       <li><strong>L2</strong>, or a click on the left trackpad, is a right click.</li>
-      <li><strong>STEAM + X</strong> opens the on-screen keyboard, but only while Steam is running.</li>
+      <li><strong>STEAM + X</strong> opens the on-screen keyboard, but only while Steam is running. If it does not appear, see the <NuxtLink to="/guides/steam-deck-keyboard">keyboard guide</NuxtLink>.</li>
     </ul>
     <p>
       Valve's
