@@ -14,7 +14,7 @@ export const guides: Guide[] = [
   {
     path: "/guides/steam-deck-netflix",
     title: "Watch Netflix on Steam Deck in Game Mode",
-    summary: "Make a Netflix shortcut for Game Mode, and what Netflix says about Chrome on Linux.",
+    summary: "Add Netflix to Game Mode, control it with the buttons and fix error M7701-1003.",
   },
   {
     path: "/guides/steam-deck-xbox-cloud-gaming",
