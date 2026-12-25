@@ -18,8 +18,8 @@ export const guides: Guide[] = [
   },
   {
     path: "/guides/steam-deck-xbox-cloud-gaming",
-    title: "Xbox Cloud Gaming for Steam Deck",
-    summary: "Microsoft's Edge setup step by step, the cloud playtime you need, and fixes for buttons that do not respond.",
+    title: "Xbox Cloud Gaming and Game Pass on Steam Deck",
+    summary: "Stream Game Pass in Edge step by step, see the cloud hours in each plan, or install PC Game Pass games on the Deck.",
   },
   {
     path: "/guides/steam-deck-geforce-now",
