@@ -173,6 +173,7 @@ function printSheet() {
           <li>Valve also says it is still improving the desktop keyboard, and some situations need a physical keyboard and mouse plugged in.</li>
           <li>Still nothing? The <NuxtLink to="/guides/steam-deck-keyboard">Steam Deck keyboard guide</NuxtLink> covers the known bugs and which update fixed them.</li>
           <li>Hold STEAM to see the combos your SteamOS version supports right now.</li>
+          <li>Deck does not start at all? <NuxtLink to="/guides/steam-deck-not-turning-on">Steam Deck not turning on or stuck on the logo</NuxtLink> has the steps for LCD and OLED.</li>
           <li>If buttons seem wrong in general, run <strong>Steam &gt; Settings &gt; Controller &gt; Test Controller Inputs</strong>, and exit it with a long press of B.</li>
         </ul>
 
