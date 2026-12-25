@@ -1,8 +1,12 @@
 <script setup lang="ts">
 const faq = [
   {
+    q: "Can you play Xbox Game Pass on Steam Deck?",
+    a: "Yes, in two ways. Essential, Premium and Ultimate include monthly cloud hours, which you stream in Microsoft Edge from Game Mode. PC Game Pass has no cloud hours, but supported PC games can be downloaded and run on the Deck with Nexus Launcher, an unofficial open-source launcher. Microsoft has no Game Pass app for SteamOS.",
+  },
+  {
     q: "Can you play Xbox Cloud Gaming on Steam Deck?",
-    a: "Yes. Xbox Cloud Gaming runs in a web browser at xbox.com/play, and Microsoft publishes a Steam Deck setup that uses Microsoft Edge in kiosk mode as a non-Steam game, so it opens from Game Mode like any other game.",
+    a: "Yes. Xbox Cloud Gaming for Steam Deck runs in a web browser at xbox.com/play, and Microsoft publishes a Steam Deck setup that uses Microsoft Edge in kiosk mode as a non-Steam game, so it opens from Game Mode like any other game.",
   },
   {
     q: "Is there an Xbox app for Steam Deck?",
@@ -10,7 +14,11 @@ const faq = [
   },
   {
     q: "Do I need Game Pass for Xbox Cloud Gaming on Steam Deck?",
-    a: "You need cloud playtime. It comes with Xbox Game Pass Essential, Premium and Ultimate as monthly hours, can be bought as hours without a subscription, or, in select regions, used for free with ads and session limits. The game itself has to be cloud-playable through Game Pass, a purchase or free-to-play access.",
+    a: "You need cloud playtime. Xbox Game Pass Essential includes 5 hours a month, Premium 10 and Ultimate 15. PC Game Pass includes none. Hours can also be bought without a subscription, or, in select regions, you can play for free with ads and session limits. The game itself has to be cloud-playable through Game Pass, a purchase or free-to-play access.",
+  },
+  {
+    q: "Does PC Game Pass work on Steam Deck?",
+    a: "Not officially. The Xbox PC app needs Windows, and PC Game Pass does not include cloud gaming. Nexus Launcher (formerly Xodus Nexus) can download and run supported PC Game Pass titles on SteamOS, but not every game works, and neither Microsoft nor Valve supports it.",
   },
   {
     q: "What internet speed does Xbox Cloud Gaming need on Steam Deck?",
@@ -42,23 +50,93 @@ useHead({
 
 <template>
   <GuidePage
-    seo-title="Xbox Cloud Gaming on Steam Deck: How to Set It Up in Edge"
-    description="Set up Xbox Cloud Gaming on Steam Deck with Microsoft Edge: install it, give it controller access, add the launch options, and see what playtime you need."
-    heading="How to play Xbox Cloud Gaming on Steam Deck"
+    seo-title="Xbox Cloud Gaming and Game Pass on Steam Deck: Setup"
+    description="Play Xbox Game Pass on Steam Deck: stream with Xbox Cloud Gaming in Edge, step by step, or install PC Game Pass games locally. Hours and limits per plan."
+    heading="Xbox Cloud Gaming and Game Pass on Steam Deck"
     eyebrow="STEAM DECK XBOX CLOUD GAMING"
     published="2026-11-26"
-    updated="2026-12-10"
+    updated="2026-12-25"
   >
     <p class="guide-lead">
-      Yes, Xbox Cloud Gaming works on Steam Deck, but there is no SteamOS app for it. You play in a browser at xbox.com/play. Microsoft documents a Steam Deck setup built on Microsoft Edge: Edge opens xbox.com/play full
-      screen as a non-Steam game, and you launch it from Game Mode like anything else in your library. This page walks through that setup and a quicker Chrome option.
+      You can play Xbox games on Steam Deck, but there is no Xbox or Game Pass app for SteamOS. Most people stream: Microsoft documents a setup where Edge opens xbox.com/play full screen as a non-Steam game, and you
+      launch it from Game Mode like anything else in your library. Since October 2026 there is also an unofficial launcher that downloads PC Game Pass games to the Deck. This page covers both, plus streaming from your
+      own console.
     </p>
 
-    <h2>What you need</h2>
+    <h2>Three ways to play Xbox games on Steam Deck</h2>
+    <table class="guide-table">
+      <thead>
+        <tr>
+          <th scope="col">Way</th>
+          <th scope="col">What you need</th>
+          <th scope="col">Good to know</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th scope="row"><a href="#cloud">Cloud gaming in Edge</a></th>
+          <td>Game Pass Essential, Premium or Ultimate, or bought cloud hours</td>
+          <td>Nothing to download, documented by Microsoft. Needs a fast connection.</td>
+        </tr>
+        <tr>
+          <th scope="row"><a href="#pc-game-pass">PC games on the Deck</a></th>
+          <td>A Game Pass plan that has the PC game, or a PC game you bought in the Microsoft Store</td>
+          <td>Uses no cloud hours. Unofficial, and only some games run.</td>
+        </tr>
+        <tr>
+          <th scope="row"><a href="#console">Your own console</a></th>
+          <td>An Xbox One or Xbox Series X|S at home</td>
+          <td>Plays what is installed on the console, through the Greenlight app.</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>Which Game Pass plans work on Steam Deck</h2>
+    <p>
+      Since November 2026, cloud gaming is a set number of hours each month instead of unlimited play. These are the numbers on Xbox's
+      <a href="https://www.xbox.com/en-US/xbox-game-pass" target="_blank" rel="noreferrer">Game Pass page</a> on December 25, 2026:
+    </p>
+    <table class="guide-table">
+      <thead>
+        <tr>
+          <th scope="col">Plan</th>
+          <th scope="col">Cloud hours a month</th>
+          <th scope="col">On the Deck</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th scope="row">Essential</th>
+          <td>5</td>
+          <td>Stream in Edge, or run the plan's PC games locally</td>
+        </tr>
+        <tr>
+          <th scope="row">Premium</th>
+          <td>10</td>
+          <td>Stream in Edge, or run the plan's PC games locally</td>
+        </tr>
+        <tr>
+          <th scope="row">Ultimate</th>
+          <td>15</td>
+          <td>Stream in Edge, or run the plan's PC games locally</td>
+        </tr>
+        <tr>
+          <th scope="row">PC Game Pass</th>
+          <td>None</td>
+          <td>Local PC games only</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>
+      When the hours run out you can buy more in the Xbox Store. Xbox explains the change in its
+      <a href="https://news.xbox.com/en-us/2026/09/03/xbox-cloud-gaming-changes/" target="_blank" rel="noreferrer">announcement from September</a>.
+    </p>
+
+    <h2 id="cloud">What you need for cloud gaming</h2>
     <ul>
       <li>
-        <strong>Cloud playtime.</strong> Xbox Game Pass Essential, Premium and Ultimate include a set number of cloud hours each month. You can also buy hours without a subscription, or, in select regions, stream
-        eligible games for free with ads and session limits. See Xbox's <a href="https://www.xbox.com/en-US/cloud-gaming" target="_blank" rel="noreferrer">cloud gaming page</a> for the current terms.
+        <strong>Cloud playtime.</strong> Your plan's monthly hours from the table above. You can also buy hours without a subscription, or, in select regions, stream eligible games for free with ads and session limits.
+        See Xbox's <a href="https://www.xbox.com/en-US/cloud-gaming" target="_blank" rel="noreferrer">cloud gaming page</a> for the current terms.
       </li>
       <li><strong>A cloud-playable game:</strong> one from your Game Pass plan, a supported game you own, or a free-to-play game. Browse what is available at xbox.com/play.</li>
       <li><strong>A fast, steady connection.</strong> Xbox recommends at least 20 Mbps, over a wired connection or 5 GHz Wi-Fi. On the Deck, wired means a dock or USB-C adapter with Ethernet.</li>
@@ -122,6 +200,40 @@ useHead({
       <li><strong>The stream stutters or drops to low quality:</strong> move closer to the router, switch the Deck to the 5 GHz band, or dock it with Ethernet. Xbox's 20 Mbps figure is a minimum for a stable stream.</li>
       <li><strong>You need to type:</strong> press STEAM + X for the on-screen keyboard. The <NuxtLink to="/steam-deck-shortcuts">shortcuts cheat sheet</NuxtLink> lists the other button combos.</li>
     </ul>
+
+    <h2 id="pc-game-pass">Install PC Game Pass games on Steam Deck</h2>
+    <p>
+      Nexus Launcher, first released as Xodus Nexus, is an open-source launcher for Microsoft Store PC games on Linux. It signs in to your Microsoft account, downloads games you own or can play through a subscription,
+      and runs them with its own Proton-based runtime. It is not made or supported by Microsoft or Valve, and Xodus, the project it builds on, tells people to use it at their own risk.
+    </p>
+    <ol class="guide-steps">
+      <li>Switch to <strong>Desktop Mode</strong>. You need a web browser there for the Microsoft sign-in.</li>
+      <li>
+        Download <code>Nexus-x86_64.AppImage</code> from the project's <a href="https://github.com/domsvoboda/nexus-launcher/releases" target="_blank" rel="noreferrer">GitHub releases</a>. Avoid copies from other sites,
+        because this app handles your Microsoft account.
+      </li>
+      <li>Open <strong>Konsole</strong> and make the file runnable, then start it:</li>
+    </ol>
+    <pre class="guide-code"><code>chmod +x ~/Downloads/Nexus-x86_64.AppImage
+~/Downloads/Nexus-x86_64.AppImage</code></pre>
+    <ol class="guide-steps" start="4">
+      <li>Choose a folder for your games and sign in with Microsoft.</li>
+      <li>Open <strong>Settings</strong> and install <strong>Standard Runtime</strong>. Games do not start without it.</li>
+      <li>Find a game in <strong>My Library</strong> or <strong>Store</strong> and choose <strong>Install</strong>.</li>
+      <li>Use <strong>Add to Steam</strong> on the installed game, so it shows up in Game Mode.</li>
+    </ol>
+    <p>
+      A finished download does not mean the game will run. Look it up in the project's
+      <a href="https://github.com/domsvoboda/nexus-launcher/wiki/Compatibility" target="_blank" rel="noreferrer">compatibility reports</a> first, above all if it is an online game with anti-cheat. If a game you can play
+      shows a license error, set your own country under <strong>Settings</strong>, <strong>Advanced</strong>, <strong>Store region</strong>. For anything that will not run, cloud gaming is the fallback.
+    </p>
+
+    <h2 id="console">Stream from your own Xbox</h2>
+    <p>
+      Greenlight is an open-source client for Xbox remote play and cloud gaming, and its developers list the Steam Deck as supported, with some small bugs. Install <strong>Greenlight</strong> from
+      <strong>Discover</strong> (it is <a href="https://flathub.org/apps/io.github.unknownskl.greenlight" target="_blank" rel="noreferrer">on Flathub</a>), add it to Steam, and sign in with the account you use on the
+      console. To get an Xbox button, map one of the Deck's back buttons to the <strong>N</strong> key. Greenlight is not a Microsoft product either.
+    </p>
 
     <h2>The quick route: a Chrome shortcut</h2>
     <p>
