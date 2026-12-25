@@ -64,7 +64,7 @@ export const guides: Guide[] = [
   {
     path: "/guides/steam-deck-discord",
     title: "Discord on Steam Deck",
-    summary: "The Discord app from Discover, discord.com in Chrome or the Deckcord plugin, in Game Mode next to your game.",
+    summary: "The Discord app from Discover, discord.com in Chrome or the Steamcord plugin, plus fixes for sound, mic and streaming.",
   },
   {
     path: "/guides/steam-deck-spotify",
