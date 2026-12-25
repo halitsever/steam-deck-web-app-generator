@@ -66,7 +66,7 @@ useHead({
       <li>
         Press <strong>STEAM + X</strong> for the on-screen keyboard. Valve's
         <a href="https://help.steampowered.com/en/faqs/view/671A-4453-E8D2-323C" target="_blank" rel="noreferrer">Desktop FAQ</a>
-        says this works while Steam is running, so start Steam on the desktop if the keyboard does not appear.
+        says this works while Steam is running, so start Steam on the desktop if the keyboard does not appear. More fixes are in the <NuxtLink to="/guides/steam-deck-keyboard">keyboard guide</NuxtLink>.
       </li>
       <li>For longer sessions, a USB or Bluetooth keyboard is far quicker. Valve's FAQ says some desktop situations still need one.</li>
       <li>In Konsole, paste with <strong>Ctrl + Shift + V</strong>. Plain Ctrl + V does not paste in most Linux terminals.</li>

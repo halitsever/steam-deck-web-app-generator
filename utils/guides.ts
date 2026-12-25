@@ -57,6 +57,11 @@ export const guides: Guide[] = [
     summary: "Get Google Chrome from Discover, add it to Game Mode, then give single sites their own shortcuts.",
   },
   {
+    path: "/guides/steam-deck-keyboard",
+    title: "Open the keyboard on Steam Deck",
+    summary: "STEAM + X in both modes, what to do when it does not show up on the desktop, and pairing a Bluetooth keyboard.",
+  },
+  {
     path: "/guides/steam-deck-desktop-mode",
     title: "Steam Deck Desktop Mode",
     summary: "Switch to the desktop and back, the trackpad and keyboard controls, and installing apps with Discover.",
