@@ -78,6 +78,7 @@ useHead({
       The generator makes one per site.
     </p>
     <GuideSteps url="https://www.youtube.com" name="YouTube" />
+    <p>If videos break up into blocks in Chrome, see <NuxtLink to="/guides/steam-deck-youtube#glitching">how to stop YouTube glitching on Steam Deck</NuxtLink>.</p>
 
     <h2>Questions</h2>
     <template v-for="f in faq" :key="f.q">
