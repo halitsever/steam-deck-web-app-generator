@@ -139,6 +139,8 @@ async function copy(id: string, text: string) {
 }
 .shot pre {
   margin: 0 0 10px;
+}
+.shot pre code {
   white-space: pre-wrap;
   overflow-wrap: anywhere;
 }

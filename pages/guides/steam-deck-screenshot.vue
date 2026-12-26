@@ -5,6 +5,7 @@ const CLIENT_OCT = "https://steamstore-a.akamaihd.net/news/externalpost/steam_co
 const OS_3620 = "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/6146943657174037209";
 const OS_394 = "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847286114031077";
 const VDF = "https://github.com/ValveSoftware/steam-for-linux/issues/12216";
+const KEYBOARD = "https://github.com/ValveSoftware/SteamOS/issues/2937";
 const RECORDING = "https://help.steampowered.com/en/faqs/view/23B7-49AD-4A28-9590";
 
 /** Screenshot fixes named in Valve's own update notes, newest first. */
@@ -82,8 +83,8 @@ useHead({
         </tr>
         <tr>
           <th scope="row">Game Mode with a keyboard</th>
-          <td>F12</td>
-          <td>STEAM, Media</td>
+          <td>No working key, see below</td>
+          <td>-</td>
         </tr>
         <tr>
           <th scope="row">Desktop Mode, the desktop or an app</th>
@@ -98,19 +99,20 @@ useHead({
       </tbody>
     </table>
 
-    <h2>Find the screenshots folder</h2>
     <p>
-      Steam makes one folder per game and names it with a number, so the files are hard to find by hand. This builds the path for you. Leave both fields empty to get every game. Nothing you type leaves your browser.
+      On a docked Deck with a keyboard, F12 does nothing in Game Mode. That is an <a :href="KEYBOARD" target="_blank" rel="noreferrer">open report</a> from October 2026 on Valve's tracker, so use STEAM + R1 on the Deck
+      or on the controller.
     </p>
+
+    <h2>Find the screenshots folder</h2>
+    <p>Steam makes one folder per game and names it with a number, so the files are hard to find by hand. This builds the path for you. Leave both fields empty to get every game. Nothing you type leaves your browser.</p>
     <GuideScreenshotFolder />
     <p>
       On the Deck, switch to <NuxtLink to="/guides/steam-deck-desktop-mode">Desktop Mode</NuxtLink> and paste the command into <NuxtLink to="/guides/steam-deck-terminal">Konsole</NuxtLink>. It copies the full-size
-      pictures and leaves the originals where they are. To open the folder in the Dolphin file manager instead, press Ctrl + L there and paste the path with your account number in it. The
-      <code>.local</code> folder is hidden, so you won't see it while browsing.
+      pictures and leaves the originals where they are. To open the folder in the Dolphin file manager instead, press Ctrl + L there and paste the path with your account number in it. The <code>.local</code> folder is
+      hidden, so you won't see it while browsing.
     </p>
-    <p>
-      Only need one game? In Desktop Mode, open Steam and choose <strong>View</strong>, <strong>Recordings &amp; Screenshots</strong>. Right-click a picture and pick <strong>Show on Disk</strong>.
-    </p>
+    <p>Only need one game? In Desktop Mode, open Steam and choose <strong>View</strong>, <strong>Recordings &amp; Screenshots</strong>. Right-click a picture and pick <strong>Show on Disk</strong>.</p>
 
     <h2>Take a screenshot in Desktop Mode</h2>
     <ol class="guide-steps">
