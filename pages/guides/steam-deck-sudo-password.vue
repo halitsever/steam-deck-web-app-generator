@@ -83,7 +83,10 @@ useHead({
       <li><strong>Factory Reset</strong>, under STEAM, Settings, System. It clears all local data, including installed games, and reinstalls Steam and SteamOS.</li>
       <li><strong>Re-imaging SteamOS</strong> from a recovery image, which wipes everything on the device.</li>
     </ul>
-    <p>Both remove far more than a password, and games will need to download again. If you only wanted sudo for one task, check first whether you need it at all: most things people do in Desktop Mode work without it.</p>
+    <p>
+      Both remove far more than a password, and games will need to download again. The <NuxtLink to="/guides/steam-deck-factory-reset">factory reset guide</NuxtLink> lists what to back up first. If you only wanted sudo
+      for one task, check first whether you need it at all: most things people do in Desktop Mode work without it.
+    </p>
 
     <h2>When you actually need sudo</h2>
     <p>You do not need a password for:</p>
