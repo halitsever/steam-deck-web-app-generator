@@ -152,7 +152,7 @@ useHead({
     <h2>Selling your Steam Deck</h2>
     <ol class="guide-steps">
       <li>Reset it with user data on, and stop at the welcome screen. Do not sign in again.</li>
-      <li>Keep the microSD card, or format it first under Settings, System, <strong>Format SD card</strong>.</li>
+      <li>Keep the <NuxtLink to="/guides/steam-deck-sd-card">microSD card</NuxtLink>, or format it first under Settings, System, <strong>Format SD card</strong>.</li>
       <li>In your Steam account, open <strong>Steam Guard</strong>, find the list of authorized devices and remove the Deck. This works from a phone or a PC, also after the Deck is gone.</li>
     </ol>
     <p>Your games belong to your account, not to the Deck. You install them again on the next one.</p>

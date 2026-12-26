@@ -87,6 +87,11 @@ export const guides: Guide[] = [
     summary: "From Settings or the boot menu, with a chooser for the mildest reset, what gets deleted, what to back up, and what to do before you sell.",
   },
   {
+    path: "/guides/steam-deck-sd-card",
+    title: "Steam Deck SD card",
+    summary: "Which microSD card to buy, a calculator for how many games fit, formatting, moving games, and fixes when the card is not recognized.",
+  },
+  {
     path: "/guides/steam-deck-screenshot",
     title: "Take a screenshot on Steam Deck",
     summary: "STEAM + R1, Spectacle on the desktop, a finder for the screenshots folder, copying them all, and fixes when nothing is saved.",
