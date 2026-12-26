@@ -117,6 +117,11 @@ export const guides: Guide[] = [
     summary: "Find Konsole in Desktop Mode, type with STEAM + X, and run a downloaded .sh file.",
   },
   {
+    path: "/guides/decky-loader",
+    title: "Decky Loader on Steam Deck",
+    summary: "Install, update and uninstall it, get it back when it is not showing up, and pick from 33 popular plugins.",
+  },
+  {
     path: "/guides/steamgriddb-steam-deck",
     title: "SteamGridDB artwork on Steam Deck",
     summary: "Covers and logos for non-Steam shortcuts with SGDBoop or the Decky Loader plugin, fixes for SGDBoop, the API key, and a maker for your own cover in the right size.",

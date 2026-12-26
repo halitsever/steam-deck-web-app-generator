@@ -119,7 +119,7 @@ useHead({
       lets you browse and apply art without leaving Game Mode. From the plugin's README:
     </p>
     <ol class="guide-steps">
-      <li>Install Decky Loader by following <a href="https://wiki.deckbrew.xyz/en/user-guide/install" target="_blank" rel="noreferrer">its install guide</a>.</li>
+      <li>Install Decky Loader by following <NuxtLink to="/guides/decky-loader">our install guide</NuxtLink>.</li>
       <li>Open the Quick Access menu, open Decky's Plugins Browser, find <strong>SteamGridDB</strong> and press Install.</li>
       <li>In your library, focus the shortcut, press the Start button (or the cog on its game page) and choose <strong>Change Artwork...</strong>.</li>
     </ol>
