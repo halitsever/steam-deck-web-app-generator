@@ -1,6 +1,18 @@
 <script setup lang="ts">
 const faq = [
   {
+    q: "How do I get a SteamGridDB API key?",
+    a: "Log in at steamgriddb.com with your Steam account, open Preferences from your profile and choose the API tab. Create a key if there is none yet, copy it and paste it into the app that asked for it. It is free.",
+  },
+  {
+    q: "Do I need an API key for SGDBoop or the Decky plugin?",
+    a: "Neither setup guide asks for one. A key is for other programs that fetch art by themselves, such as UWPHook, Steam Tinker Launch or an emulator frontend.",
+  },
+  {
+    q: "What size is Steam library artwork?",
+    a: "Valve's sizes are 600 x 900 pixels for the cover, 920 x 430 for the wide cover and 3840 x 1240 for the background, which also works at 1920 x 620. The logo is a transparent PNG, 1280 pixels wide or 720 tall.",
+  },
+  {
     q: "What is SteamGridDB Boop?",
     a: "SGDBoop is SteamGridDB's small helper app. Once installed, buttons on the SteamGridDB website apply an image straight to a game or non-Steam shortcut in your Steam library, so you do not download and set it by hand.",
   },
@@ -38,16 +50,17 @@ useHead({
 
 <template>
   <GuidePage
-    seo-title="SteamGridDB on Steam Deck: SGDBoop, Decky Plugin and Fixes"
-    description="Add SteamGridDB art to Steam Deck shortcuts with SGDBoop in Desktop Mode or the Decky plugin in Game Mode, and what to do when SGDBoop stops working."
+    seo-title="SteamGridDB on Steam Deck: Boop, Decky Plugin, API Key"
+    description="Add SteamGridDB art to Steam Deck with SGDBoop or the Decky plugin, get your API key, fix Boop, or make your own cover in the right size on this page."
     heading="Custom artwork for Steam Deck shortcuts with SteamGridDB"
     eyebrow="STEAMGRIDDB"
     published="2026-11-28"
-    updated="2026-12-08"
+    updated="2026-12-26"
   >
     <p class="guide-lead">
       A website you add with this generator shows up in your library without artwork, under a name like <code>YouTube.sh</code>. SteamGridDB, a community site of game artwork, can turn it into a proper cover with a
-      background and logo. There are two ways to apply that art on a Steam Deck: SGDBoop from Desktop Mode, or the SteamGridDB plugin for Decky Loader in Game Mode.
+      background and logo. There are two ways to apply that art on a Steam Deck: SGDBoop from Desktop Mode, or the SteamGridDB plugin for Decky Loader in Game Mode. If nobody has made art for it,
+      <a href="#make-your-own">make your own below</a>.
     </p>
 
     <h2>What SteamGridDB is</h2>
@@ -122,7 +135,72 @@ useHead({
       <li><strong>SGDBoop</strong> is one app from Discover and changes nothing in Game Mode itself. You pick art in a desktop browser.</li>
       <li><strong>The Decky plugin</strong> works from the couch in Game Mode, but it needs Decky Loader, a third-party add-on.</li>
     </ul>
-    <p>You can also set art by hand in the Steam desktop client by right-clicking a library tile, if you have already downloaded the images.</p>
+
+    <h2 id="api-key">Get a SteamGridDB API key</h2>
+    <p>
+      Some programs download covers from SteamGridDB on their own and ask you for a key first. Examples are UWPHook, Steam Tinker Launch, Playnite's SteamGridDB extension and several emulator frontends. The key is free
+      and tied to your account:
+    </p>
+    <ol class="guide-steps">
+      <li>Open <a href="https://www.steamgriddb.com/profile/preferences/api" target="_blank" rel="noreferrer">the API page in your SteamGridDB preferences</a>.</li>
+      <li>Log in. SteamGridDB uses your Steam account, so there is no separate password. Check that the login page is on steamcommunity.com before you type anything.</li>
+      <li>Create a key if there is none yet, and copy it.</li>
+      <li>Paste it into the SteamGridDB or API key field in the settings of your program.</li>
+    </ol>
+    <p>
+      Treat the key like a password. If a program says it is invalid, copy it again without spaces at the ends, then try a new key. A SteamGridDB key is not the same as a Steam Web API key, and one does not work in place
+      of the other. Setup guides for SGDBoop and the Decky plugin do not ask for a key at all.
+    </p>
+
+    <h2 id="make-your-own">Make your own cover, background or icon</h2>
+    <p>
+      Small websites and home-made shortcuts often have nothing on SteamGridDB. Choose a picture, or just type a name, and download the image in the size Steam expects. Your picture stays in your browser and is not
+      uploaded.
+    </p>
+    <GuideArtworkMaker />
+    <h3>Put the image into Steam</h3>
+    <p>In Desktop Mode, open the Steam client and go to your library:</p>
+    <table class="guide-table">
+      <thead>
+        <tr>
+          <th scope="col">Image</th>
+          <th scope="col">Size in pixels</th>
+          <th scope="col">Where to set it</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th scope="row">Cover</th>
+          <td>600 x 900</td>
+          <td>Right-click the game in the grid, Manage, Set Custom Artwork</td>
+        </tr>
+        <tr>
+          <th scope="row">Wide cover</th>
+          <td>920 x 430</td>
+          <td>The same menu, on the wide tile the game has under Recent Games</td>
+        </tr>
+        <tr>
+          <th scope="row">Background</th>
+          <td>3840 x 1240, or 1920 x 620</td>
+          <td>Open the game's page, right-click the banner, Set Custom Background</td>
+        </tr>
+        <tr>
+          <th scope="row">Logo</th>
+          <td>1280 wide or 720 tall, transparent PNG</td>
+          <td>Right-click the banner, Set Custom Logo</td>
+        </tr>
+        <tr>
+          <th scope="row">Icon</th>
+          <td>256 x 256</td>
+          <td>Right-click the game, Properties, then the small square next to its name</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>
+      Cover, background and logo sizes come from
+      <a href="https://partner.steamgames.com/doc/store/assets/libraryassets" target="_blank" rel="noreferrer">Valve's page for developers</a>. Keep faces and text near the middle of the background: Valve only promises
+      that the central 860 x 380 pixels of the full size stay visible when the window changes.
+    </p>
 
     <h2>Make a shortcut worth decorating</h2>
     <p>No shortcut yet? The generator turns any website into a non-Steam game that opens full screen in Chrome:</p>
