@@ -256,9 +256,9 @@ useHead({
 
     <h2>Related guides</h2>
     <p>
-      For a keyboard or a mouse, see <NuxtLink to="/guides/steam-deck-keyboard">the keyboard guide</NuxtLink>. To play your PS5 on the Deck, use <NuxtLink to="/guides/steam-deck-chiaki">chiaki-ng</NuxtLink>. For Game
-      Pass, there is the <NuxtLink to="/guides/steam-deck-xbox-cloud-gaming">Xbox Cloud Gaming guide</NuxtLink>. The button combos of the Deck itself are on the
-      <NuxtLink to="/steam-deck-shortcuts">shortcuts cheat sheet</NuxtLink>.
+      To move the picture to a big screen, <NuxtLink to="/guides/steam-deck-tv">connect the Deck to a TV</NuxtLink>. For a keyboard or a mouse, see
+      <NuxtLink to="/guides/steam-deck-keyboard">the keyboard guide</NuxtLink>. To play your PS5 on the Deck, use <NuxtLink to="/guides/steam-deck-chiaki">chiaki-ng</NuxtLink>. For Game Pass, there is the
+      <NuxtLink to="/guides/steam-deck-xbox-cloud-gaming">Xbox Cloud Gaming guide</NuxtLink>. The button combos of the Deck itself are on the <NuxtLink to="/steam-deck-shortcuts">shortcuts cheat sheet</NuxtLink>.
     </p>
 
     <h2>Questions</h2>
