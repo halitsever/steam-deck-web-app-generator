@@ -82,6 +82,11 @@ export const guides: Guide[] = [
     summary: "Switch to the desktop and back, the trackpad and keyboard controls, and installing apps with Discover.",
   },
   {
+    path: "/guides/steam-deck-screenshot",
+    title: "Take a screenshot on Steam Deck",
+    summary: "STEAM + R1, Spectacle on the desktop, a finder for the screenshots folder, copying them all, and fixes when nothing is saved.",
+  },
+  {
     path: "/guides/steam-deck-discord",
     title: "Discord on Steam Deck",
     summary: "The Discord app from Discover, discord.com in Chrome or the Steamcord plugin, plus fixes for sound, mic and streaming.",
