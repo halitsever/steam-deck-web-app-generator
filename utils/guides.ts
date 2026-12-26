@@ -104,7 +104,7 @@ export const guides: Guide[] = [
   {
     path: "/guides/steam-deck-sudo-password",
     title: "Steam Deck sudo password",
-    summary: "Why there is no default password, how to set one with passwd, and what Valve offers if you forget it.",
+    summary: "Why there is no default password, how to set one with passwd, how to check for one, and how to reset a forgotten one without losing data.",
   },
   {
     path: "/guides/steam-deck-terminal",
