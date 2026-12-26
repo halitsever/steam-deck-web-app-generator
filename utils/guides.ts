@@ -104,7 +104,7 @@ export const guides: Guide[] = [
   {
     path: "/guides/steamgriddb-steam-deck",
     title: "SteamGridDB artwork on Steam Deck",
-    summary: "Covers and logos for non-Steam shortcuts with SGDBoop or the Decky Loader plugin, and fixes when SGDBoop stops working.",
+    summary: "Covers and logos for non-Steam shortcuts with SGDBoop or the Decky Loader plugin, fixes for SGDBoop, the API key, and a maker for your own cover in the right size.",
   },
   {
     path: "/guides/steam-deck-not-turning-on",
