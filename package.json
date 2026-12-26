@@ -30,6 +30,8 @@
   "overrides": {
     "readdir-glob": {
       "minimatch": "^11.0.9"
-    }
+    },
+    "tar": "^8.2.1",
+    "koa": "^3.3.1"
   }
 }
