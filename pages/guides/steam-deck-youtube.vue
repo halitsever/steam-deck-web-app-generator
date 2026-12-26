@@ -176,9 +176,9 @@ useHead({
 
     <h2 id="glitching">YouTube glitching on Steam Deck: how to stop it</h2>
     <p>
-      The picture turns into blocks, jumps between two frames or flashes, the sound carries on, and after a few seconds it is fine again. Your Deck is not broken. It is a fault in hardware video decoding that
-      <a :href="REPORT" target="_blank" rel="noreferrer">Deck owners reported to Valve</a> for Chrome and Firefox, on the desktop and in Game Mode apps. If flashing images are a risk for you, change the setting before
-      you watch.
+      The picture turns into blocks, jumps between two frames or flashes, the sound carries on, and after a few seconds it is fine again. It is most likely software, not a broken Deck: a fault in hardware video decoding
+      that
+      <a :href="REPORT" target="_blank" rel="noreferrer">Deck owners reported to Valve</a> for Chrome and Firefox. VacuumTube users see it too. If flashing images are a risk for you, change the setting before you watch.
     </p>
     <table class="guide-table">
       <thead>
@@ -213,8 +213,8 @@ useHead({
 
     <h3>Does a SteamOS update fix it?</h3>
     <p>
-      It looks that way. Two people in the same report moved to SteamOS 3.10, which has newer video firmware, turned hardware decoding back on and saw no more glitches. On December 26, 2026, 3.10 was in the Beta channel
-      and the stable version was 3.9.10. You can wait for the stable release and use the setting above until then. After you update, undo the change and see if the picture stays clean.
+      It looks that way. Two people in the same report tried SteamOS 3.10, which has newer video firmware, and the glitches were gone with hardware decoding on. On December 26, 2026, 3.10 was in the Beta channel and the
+      stable version was 3.9.10. You can wait for the stable release and use the setting above until then. After you update, undo the change and see if the picture stays clean.
     </p>
 
     <h3>Other YouTube problems on the Deck</h3>
