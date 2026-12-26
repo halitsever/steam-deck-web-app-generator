@@ -92,7 +92,7 @@ useHead({
     <h2>Option 3: Steamcord or Deckcord, plugins for Decky Loader</h2>
     <p>
       Two community plugins put Discord in the Quick Access menu, so you can mute or read a message without leaving the game. Both need Decky Loader first; follow
-      <a href="https://wiki.deckbrew.xyz/en/user-guide/install" target="_blank" rel="noreferrer">its install guide</a>.
+      <NuxtLink to="/guides/decky-loader">our install guide</NuxtLink>.
     </p>
     <table class="guide-table">
       <thead>
