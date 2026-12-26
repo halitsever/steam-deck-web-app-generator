@@ -264,7 +264,7 @@ useHead({
     <h2>Related guides</h2>
     <p>
       The <NuxtLink to="/steam-deck-shortcuts">Steam Deck shortcuts cheat sheet</NuxtLink> prints the everyday button combos on one page. If the Deck starts and only the desktop gives you trouble, see the
-      <NuxtLink to="/guides/steam-deck-desktop-mode">Desktop Mode guide</NuxtLink>.
+      <NuxtLink to="/guides/steam-deck-desktop-mode">Desktop Mode guide</NuxtLink>. Want to erase it on purpose? See <NuxtLink to="/guides/steam-deck-factory-reset">how to factory reset a Steam Deck</NuxtLink>.
     </p>
 
     <h2>Questions</h2>

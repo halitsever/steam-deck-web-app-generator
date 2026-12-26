@@ -82,6 +82,11 @@ export const guides: Guide[] = [
     summary: "Switch to the desktop and back, the trackpad and keyboard controls, and installing apps with Discover.",
   },
   {
+    path: "/guides/steam-deck-factory-reset",
+    title: "Factory reset a Steam Deck",
+    summary: "From Settings or the boot menu, with a chooser for the mildest reset, what gets deleted, what to back up, and what to do before you sell.",
+  },
+  {
     path: "/guides/steam-deck-screenshot",
     title: "Take a screenshot on Steam Deck",
     summary: "STEAM + R1, Spectacle on the desktop, a finder for the screenshots folder, copying them all, and fixes when nothing is saved.",

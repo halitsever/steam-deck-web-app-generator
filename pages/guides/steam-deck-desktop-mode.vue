@@ -138,7 +138,7 @@ useHead({
     <p>
       Valve's troubleshooting guide asks you to exit or disable any third-party applications installed through Desktop Mode and test again before anything else. If the Deck is in a bad state, its
       <a href="https://help.steampowered.com/en/faqs/view/1B71-EDF2-EB6D-2BB3" target="_blank" rel="noreferrer">SteamOS recovery page</a>
-      lists the options, from rolling back to the previous OS version while keeping your data to a full factory reset.
+      lists the options, from rolling back to the previous OS version while keeping your data to a full <NuxtLink to="/guides/steam-deck-factory-reset">factory reset</NuxtLink>.
     </p>
 
     <h2>Questions</h2>
