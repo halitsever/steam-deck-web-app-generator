@@ -45,13 +45,22 @@ const answer = computed(() => {
         "Bug still there? Run it again with user data switched on as well.",
       ],
     };
+  if (goal.value === "password")
+    return {
+      name: "Set a new password, no reset needed",
+      keeps: "Games, saves and files stay",
+      steps: [
+        "Connect a USB keyboard through a hub or dock.",
+        "Hold the ... button, press Power and choose the third entry, Current + Boot Menu.",
+        "Add systemd.debug_shell to the boot line, start the Deck and run passwd deck. Our sudo password guide has every step.",
+        "No keyboard to be found? Only then use Factory Reset in Settings, after a backup.",
+      ],
+    };
   const seller = goal.value === "sell";
   const first = [card, ...(seller ? [] : [backup])];
   const last = seller
     ? ["Stop when you see the language screen. The next owner takes it from there.", "On your own phone or PC, open Steam Guard in your account settings and remove the Deck from your authorized devices."]
-    : goal.value === "password"
-      ? ["Sign in, install your games again, and set a new password with passwd in Konsole."]
-      : ["Sign in, put the card back and install your games again."];
+    : ["Sign in, put the card back and install your games again."];
   return {
     name: state.value === "starts" ? "Factory Reset in Settings" : "Erase user data from the SteamOS menu",
     keeps: "Everything on the internal drive is deleted",

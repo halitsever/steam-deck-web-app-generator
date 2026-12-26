@@ -60,6 +60,8 @@ useHead({
     <p>Many problems do not need a full reset. Pick your case and you get the mildest one that solves it.</p>
     <GuideResetChooser />
 
+    <p>For a lost password, the full steps are in the <NuxtLink to="/guides/steam-deck-sudo-password#forgot">sudo password guide</NuxtLink>.</p>
+
     <h2>What each reset deletes</h2>
     <table class="guide-table">
       <thead>
