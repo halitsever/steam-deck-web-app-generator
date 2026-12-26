@@ -42,6 +42,11 @@ export const guides: Guide[] = [
     summary: "Valve's steps for any PC and Steam Deck, plus fixes for missing games, Windows .exe files with Proton, and Epic or GOG games.",
   },
   {
+    path: "/guides/non-steam-game-features",
+    title: "What works with non-Steam games in Steam",
+    summary: "Hours, achievements, the overlay, Remote Play Together, cloud saves and icons: what a non-Steam game gets and what it does not.",
+  },
+  {
     path: "/guides/steam-deck-moonlight",
     title: "Moonlight on Steam Deck",
     summary: "Stream games from your PC with Sunshine: setup, the best settings for LCD and OLED, and fixes for a black screen or double input.",

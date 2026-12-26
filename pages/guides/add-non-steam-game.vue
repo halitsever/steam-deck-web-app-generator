@@ -22,7 +22,7 @@ const faq = [
   },
   {
     q: "How do I run a Windows .exe as a non-Steam game on Steam Deck?",
-    a: "Add the .exe with Browse, then in Game Mode open the game's Properties, go to Compatibility and tick Force the use of a specific Steam Play compatibility tool. Pick a Proton version and press Play.",
+    a: "Add the .exe with Browse and press Play. Since the Steam update of October 13, 2026, Windows programs added this way run in Proton by default. If the game does not start, open Properties, Compatibility and force another Proton version.",
   },
   {
     q: "Can I add Fortnite as a non-Steam game on Steam Deck?",
@@ -59,7 +59,7 @@ useHead({
     heading="Add a non-Steam game to Steam or Steam Deck"
     eyebrow="ADD NON-STEAM GAME"
     published="2026-11-28"
-    updated="2026-12-10"
+    updated="2026-12-26"
   >
     <p class="guide-lead">
       A non-Steam game is any program you add to your Steam library yourself instead of buying it on Steam. It can be a game from another store, an emulator, an app, a browser or a script. Once added, it launches from
@@ -113,6 +113,12 @@ useHead({
       <strong>Set Custom Background</strong> and <strong>Set Custom Logo</strong>. For ready-made images, see the <NuxtLink to="/guides/steamgriddb-steam-deck">SteamGridDB guide</NuxtLink>.
     </p>
 
+    <h3>What works after you add it</h3>
+    <p>
+      The overlay, controller settings and screenshots work, and Steam now counts your hours. Achievements, cloud saves and Workshop do not. The full list, with steps for each, is in
+      <NuxtLink to="/guides/non-steam-game-features">what works with non-Steam games</NuxtLink>.
+    </p>
+
     <h2>On Steam Deck: from Desktop Mode</h2>
     <p>
       From Valve's
@@ -143,8 +149,11 @@ useHead({
       the <strong>Permissions</strong> tab, or run <code>chmod +x</code> on it in the <NuxtLink to="/guides/steam-deck-terminal">terminal</NuxtLink>.
     </p>
 
-    <h3>Windows games (.exe) on Steam Deck: turn on Proton</h3>
-    <p>SteamOS is Linux, so a Windows game added as a non-Steam game needs Proton, the compatibility layer Steam uses for Windows games:</p>
+    <h3>Windows games (.exe) on Steam Deck: Proton</h3>
+    <p>
+      SteamOS is Linux, so a Windows game added as a non-Steam game needs Proton, the compatibility layer Steam uses for Windows games. Since the Steam client update of October 13, 2026, Steam picks Proton for such a
+      program by itself. Choose a version by hand if the game does not start, or if you added it before that update:
+    </p>
     <ol class="guide-steps">
       <li>Add the game's <code>.exe</code> as above, with the file type filter set to <strong>All Files</strong>.</li>
       <li>Back in Game Mode, select the game in the <strong>Non-Steam</strong> tab, press the gear button and open <strong>Properties</strong>.</li>
@@ -153,8 +162,8 @@ useHead({
     </ol>
     <p>
       If the <code>.exe</code> is an installer rather than the game, the steps are the same, but the installer puts the game inside that Windows folder: Proton keeps one per shortcut under
-      <code>~/.local/share/Steam/steamapps/compatdata/</code>, with the game's files in <code>pfx/drive_c</code>. When the installer finishes, add the installed game's <code>.exe</code> from there as a new non-Steam
-      game, turn on Proton for it the same way, and remove the installer shortcut.
+      <code>~/.local/share/Steam/steamapps/compatdata/</code>, with the game's files in <code>pfx/drive_c</code>. When the installer finishes, add the installed game's <code>.exe</code> from there as a new non-Steam game
+      and remove the installer shortcut.
     </p>
 
     <h3>Epic, GOG and Amazon games on Steam Deck</h3>
