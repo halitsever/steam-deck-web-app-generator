@@ -57,6 +57,11 @@ export const guides: Guide[] = [
     summary: "Get Google Chrome from Discover, add it to Game Mode, then give single sites their own shortcuts.",
   },
   {
+    path: "/guides/steam-deck-controller",
+    title: "Connect a controller to Steam Deck",
+    summary: "Pairing steps for PS5, PS4, Xbox, Switch Pro and Steam Controller, and what to do when one will not connect.",
+  },
+  {
     path: "/guides/steam-deck-keyboard",
     title: "Open the keyboard on Steam Deck",
     summary: "STEAM + X in both modes, what to do when it does not show up on the desktop, and pairing a Bluetooth keyboard.",

@@ -174,6 +174,7 @@ function printSheet() {
           <li>Still nothing? The <NuxtLink to="/guides/steam-deck-keyboard">Steam Deck keyboard guide</NuxtLink> covers the known bugs and which update fixed them.</li>
           <li>Hold STEAM to see the combos your SteamOS version supports right now.</li>
           <li>Deck does not start at all? <NuxtLink to="/guides/steam-deck-not-turning-on">Steam Deck not turning on or stuck on the logo</NuxtLink> has the steps for LCD and OLED.</li>
+          <li>Playing with a separate pad? See how to <NuxtLink to="/guides/steam-deck-controller">connect a PS5, PS4 or Xbox controller</NuxtLink>.</li>
           <li>If buttons seem wrong in general, run <strong>Steam &gt; Settings &gt; Controller &gt; Test Controller Inputs</strong>, and exit it with a long press of B.</li>
         </ul>
 
