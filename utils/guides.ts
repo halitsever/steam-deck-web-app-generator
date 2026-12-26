@@ -57,6 +57,11 @@ export const guides: Guide[] = [
     summary: "Get Google Chrome from Discover, add it to Game Mode, then give single sites their own shortcuts.",
   },
   {
+    path: "/guides/steam-deck-tv",
+    title: "Connect a Steam Deck to a TV",
+    summary: "With a dock, a USB-C to HDMI cable or Steam Link, plus fixes for no signal, a cut-off picture, blurry games and missing sound.",
+  },
+  {
     path: "/guides/steam-deck-controller",
     title: "Connect a controller to Steam Deck",
     summary: "Pairing steps for PS5, PS4, Xbox, Switch Pro and Steam Controller, and what to do when one will not connect.",
