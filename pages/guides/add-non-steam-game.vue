@@ -135,7 +135,7 @@ useHead({
       Valve writes the same FAQ for the Steam Machine, so these steps work there too. In Desktop Mode you can also right-click a program or script in the Dolphin file manager and choose <strong>Add to Steam</strong>. If
       that shortcut does not start, remove it and add the file again through the Steam client, where you can check its Target in Properties. If the app you want is a browser, the
       <NuxtLink to="/guides/install-chrome-steam-deck">Chrome on Steam Deck guide</NuxtLink> walks through that case. For Moonlight, the app that streams games from your PC, see the
-      <NuxtLink to="/guides/steam-deck-moonlight">Moonlight on Steam Deck guide</NuxtLink>.
+      <NuxtLink to="/guides/steam-deck-moonlight">Moonlight on Steam Deck guide</NuxtLink>, and for Minecraft the <NuxtLink to="/guides/minecraft-steam-deck">Minecraft on Steam Deck guide</NuxtLink>.
     </p>
 
     <h3>When the game is not in the list on Steam Deck</h3>

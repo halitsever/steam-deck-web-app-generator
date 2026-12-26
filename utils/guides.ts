@@ -117,6 +117,11 @@ export const guides: Guide[] = [
     summary: "Find Konsole in Desktop Mode, type with STEAM + X, and run a downloaded .sh file.",
   },
   {
+    path: "/guides/minecraft-steam-deck",
+    title: "Minecraft on Steam Deck",
+    summary: "Java with Prism Launcher or Bedrock with a community launcher, picked by the copy you own, plus controls, modpacks and fixes.",
+  },
+  {
     path: "/guides/decky-loader",
     title: "Decky Loader on Steam Deck",
     summary: "Install, update and uninstall it, get it back when it is not showing up, and pick from 33 popular plugins.",
