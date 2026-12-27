@@ -103,29 +103,29 @@ useHead({
         <tr>
           <th scope="col">Browser</th>
           <th scope="col">Pick it for</th>
-          <th scope="col">Flathub package</th>
+          <th scope="col">Package on Flathub</th>
         </tr>
       </thead>
       <tbody>
         <tr>
           <th scope="row">Google Chrome</th>
           <td>The quickest setup in Game Mode, and one-site shortcuts</td>
-          <td><code>com.google.Chrome</code><br />Community-provided, not verified by Google</td>
+          <td>Community-provided, not verified by Google</td>
         </tr>
         <tr>
           <th scope="row">Firefox</th>
           <td>Your Firefox logins and add-ons</td>
-          <td><code>org.mozilla.firefox</code><br />Verified by Mozilla</td>
+          <td>Verified by Mozilla</td>
         </tr>
         <tr>
           <th scope="row">Microsoft Edge</th>
           <td>Xbox Cloud Gaming</td>
-          <td><code>com.microsoft.Edge</code><br />Community-provided, not verified by Microsoft</td>
+          <td>Community-provided, not verified by Microsoft</td>
         </tr>
         <tr>
           <th scope="row">Brave</th>
           <td>Ad blocking with no add-on</td>
-          <td><code>com.brave.Browser</code><br />Verified by Brave Software</td>
+          <td>Verified by Brave Software</td>
         </tr>
       </tbody>
     </table>
