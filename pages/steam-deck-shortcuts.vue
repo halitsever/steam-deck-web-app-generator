@@ -16,7 +16,9 @@ interface Group {
 const BASIC = { label: "Steam Deck Basic Use & Troubleshooting Guide", href: "https://help.steampowered.com/en/faqs/view/69E3-14AF-9764-4C28" };
 const DESKTOP = { label: "Steam Deck Desktop FAQ", href: "https://help.steampowered.com/en/faqs/view/671A-4453-E8D2-323C" };
 
-/** Only combos Valve documents in its help pages; the full on-device list appears when you hold STEAM. */
+const EMUDECK = { label: "EmuDeck wiki, SteamOS hotkeys", href: "https://emudeck.github.io/controls-and-hotkeys/steamos/hotkeys/" };
+
+/** From Valve's help pages where they cover a combo, otherwise from the EmuDeck wiki; each group names its source. */
 const groups: Group[] = [
   {
     id: "game-mode",
@@ -30,6 +32,34 @@ const groups: Group[] = [
       { keys: ["A on a game", "Gamepad icon"], action: "Controller settings for that game", join: "then" },
     ],
     source: BASIC,
+  },
+  {
+    id: "steam-button",
+    title: "STEAM button shortcuts",
+    intro: "Hold STEAM and press the second control. They work on top of a running game.",
+    rows: [
+      { keys: ["STEAM", "Left stick up"], action: "Brightness up" },
+      { keys: ["STEAM", "Left stick down"], action: "Brightness down" },
+      { keys: ["STEAM", "L1"], action: "Magnifier" },
+      { keys: ["STEAM", "R1"], action: "Screenshot" },
+      { keys: ["STEAM", "Hold B"], action: "Force the running game to close" },
+    ],
+    source: { label: "Digital Trends, Steam Deck tips", href: "https://www.digitaltrends.com/computing/steam-deck-tricks-and-tips/" },
+  },
+  {
+    id: "mouse-and-keys",
+    title: "Mouse and keyboard keys on the Deck",
+    intro: "For a launcher or menu that ignores the gamepad. These send a mouse click or a single key.",
+    rows: [
+      { keys: ["STEAM", "Right trackpad"], action: "Move the mouse pointer" },
+      { keys: ["STEAM", "Right stick"], action: "Move the mouse pointer" },
+      { keys: ["STEAM", "R2"], action: "Left-click" },
+      { keys: ["STEAM", "L2"], action: "Right-click" },
+      { keys: ["STEAM", "D-pad right"], action: "Enter" },
+      { keys: ["STEAM", "D-pad down"], action: "Tab" },
+      { keys: ["STEAM", "D-pad left"], action: "Escape" },
+    ],
+    source: EMUDECK,
   },
   {
     id: "power",
@@ -71,7 +101,7 @@ const groups: Group[] = [
   },
 ];
 
-const description = "The Steam Deck keyboard shortcut is STEAM + X, and L2 right-clicks in Desktop Mode. A printable cheat sheet of the button combos Valve documents.";
+const description = "The Steam Deck keyboard shortcut is STEAM + X, and L2 right-clicks in Desktop Mode. Every STEAM button combo for brightness, screenshots, Enter, Tab and Escape.";
 
 useSeoMeta({
   title: "Steam Deck Keyboard Shortcut and Button Combos",
@@ -91,7 +121,19 @@ const faq = [
   },
   {
     q: "How do you right-click on Steam Deck?",
-    a: "In Desktop Mode, press L2 or click the left trackpad. R2 or a click of the right trackpad is the left click. In Game Mode, each game or shortcut follows its own controller layout, so right-click is whatever that layout maps it to.",
+    a: "In Desktop Mode, press L2 or click the left trackpad. R2 or a click of the right trackpad is the left click. In Game Mode, hold STEAM and press L2.",
+  },
+  {
+    q: "How do you change the brightness on Steam Deck with buttons?",
+    a: "Hold STEAM and push the left stick up for brighter or down for darker. It works while a game is running.",
+  },
+  {
+    q: "How do you force quit a game on Steam Deck?",
+    a: "Hold STEAM, then hold B until the game closes. Anything you have not saved is lost.",
+  },
+  {
+    q: "How do you press Enter, Tab or Escape on Steam Deck?",
+    a: "Hold STEAM and press the D-pad: right is Enter, down is Tab and left is Escape. For any other key, open the on-screen keyboard with STEAM + X.",
   },
   {
     q: "How do I see every Steam Deck shortcut?",
@@ -125,8 +167,8 @@ function printSheet() {
           <span class="dot" aria-hidden="true" />
           CHEAT SHEET
         </div>
-        <h1>Steam Deck shortcuts cheat sheet</h1>
-        <p class="panel-sub">STEAM + X opens the keyboard, and L2 right-clicks on the desktop. Below are the other combos, power holds and desktop controls from Valve's help pages, on one page you can print.</p>
+        <h1>Steam Deck keyboard shortcut and button combos</h1>
+        <p class="panel-sub">STEAM + X opens the keyboard, and L2 right-clicks on the desktop. Below are the other STEAM button combos, power holds and desktop controls, on one page you can print.</p>
       </header>
 
       <div class="guide-body">
@@ -163,8 +205,8 @@ function printSheet() {
           right trackpad first, then press the trigger. These come from Valve's <a :href="DESKTOP.href" target="_blank" rel="noreferrer">{{ DESKTOP.label }}</a>.
         </p>
         <p>
-          In Game Mode there is no fixed right-click. A game or a non-Steam shortcut, such as a browser, uses its own controller layout. Press A on it in your library and select the gamepad icon to see or change what
-          each button does.
+          In Game Mode, hold <strong>STEAM</strong> and press <strong>L2</strong>. Move the pointer with STEAM and the right trackpad. If you need the mouse all the time in one game, give that game a mouse layout
+          instead: press A on it in your library and select the gamepad icon.
         </p>
 
         <h2>Keyboard shortcut not working?</h2>
@@ -184,7 +226,7 @@ function printSheet() {
           <h3>{{ f.q }}</h3>
           <p>{{ f.a }}</p>
         </template>
-        <p class="shortcut-source">Checked against Valve's help pages on November 28, 2026. SteamOS updates can add or change combos.</p>
+        <p class="shortcut-source">Valve's help pages checked on November 28, 2026, the other two sources on December 27, 2026. SteamOS updates can add or change combos.</p>
       </div>
     </article>
 
