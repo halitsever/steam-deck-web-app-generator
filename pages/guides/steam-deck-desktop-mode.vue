@@ -1,4 +1,6 @@
 <script setup lang="ts">
+const ISSUES = "https://github.com/ValveSoftware/SteamOS/issues";
+
 const faq = [
   {
     q: "How do I get to Desktop Mode on Steam Deck?",
@@ -11,6 +13,10 @@ const faq = [
   {
     q: "What if Return to Gaming Mode is missing from the desktop?",
     a: "Open the application launcher at the left end of the taskbar and log out, or restart the Deck from the same menu. Both end the desktop session and bring back Gaming Mode.",
+  },
+  {
+    q: "Why does my Steam Deck keep starting in Desktop Mode?",
+    a: "The setting that starts the Deck in Desktop Mode is probably on. Open Steam on the desktop, go to Big Picture Mode, open Settings, turn it off and restart.",
   },
   {
     q: "How do I right-click in Steam Deck Desktop Mode?",
@@ -43,11 +49,11 @@ useHead({
 <template>
   <GuidePage
     seo-title="Steam Deck Desktop Mode: How to Exit, Switch and Right-Click"
-    description="Exit Steam Deck Desktop Mode with Return to Gaming Mode, a log out or a restart. Also how to switch to it, right-click with L2 and open the keyboard."
+    description="Exit Steam Deck Desktop Mode with Return to Gaming Mode or a restart. Fixes for a Deck stuck in Desktop Mode or on a black screen, and all the controls."
     heading="How to exit Desktop Mode on Steam Deck, and how to get in"
     eyebrow="STEAM DECK DESKTOP MODE"
     published="2026-11-28"
-    updated="2026-12-22"
+    updated="2026-12-27"
   >
     <p class="guide-lead">
       To exit Desktop Mode on Steam Deck, double-click <strong>Return to Gaming Mode</strong> on the desktop. If that shortcut is gone, log out or restart from the application launcher; the Deck comes back in Gaming Mode
@@ -59,11 +65,40 @@ useHead({
     <ol class="guide-steps">
       <li><strong>Return to Gaming Mode.</strong> Double-click the shortcut of that name on the desktop. Move the pointer with the right trackpad and click with R2, or double-tap it on the touchscreen.</li>
       <li><strong>Log out.</strong> Open the application launcher at the left end of the taskbar and choose Log Out. Ending the desktop session drops you back into Gaming Mode.</li>
-      <li><strong>Restart.</strong> Choose Restart in the same launcher. The Deck boots into Gaming Mode, as it always does.</li>
+      <li><strong>Restart.</strong> Choose Restart in the same launcher. The Deck boots into Gaming Mode, unless you have set it to start in Desktop Mode.</li>
     </ol>
     <p>
       If the screen or pointer does not respond at all, hold the power button until the Deck turns off, then turn it back on. It starts in Gaming Mode. Use this only as a last resort, because unsaved work in open desktop
       apps is lost.
+    </p>
+
+    <h2 id="stuck">Steam Deck stuck in Desktop Mode, or a black screen</h2>
+    <p>Pick what you see. Each fix starts with the step that changes the least.</p>
+    <GuideDesktopFix />
+    <p>These steps come from reports on Valve's bug tracker. We have not caused these faults on a Deck ourselves.</p>
+    <ul>
+      <li>
+        <strong>Starts in Desktop Mode.</strong> An owner had turned the setting on as a way around another bug and had to
+        <a :href="`${ISSUES}/3201`" target="_blank" rel="noreferrer">switch it off in Big Picture Mode</a> to get Game Mode back.
+      </li>
+      <li>
+        <strong>Return to Gaming Mode fails.</strong> The shortcut and other apps stop opening with an error, and
+        <a :href="`${ISSUES}/2117`" target="_blank" rel="noreferrer">only a restart helps</a>.
+      </li>
+      <li>
+        <strong>Black screen with a pointer.</strong> Reported on
+        <a :href="`${ISSUES}/3097`" target="_blank" rel="noreferrer">an LCD Deck with SteamOS 3.9.5</a>. Another user says it looks fixed in 3.11, which was still a preview on November 30, 2026.
+      </li>
+      <li>
+        <strong>Black monitor on a dock.</strong> <a :href="`${ISSUES}/3090`" target="_blank" rel="noreferrer">Unplugging and replugging the dock</a> brings the picture back. For
+        <a :href="`${ISSUES}/2976`" target="_blank" rel="noreferrer">some Sony TVs</a> it took a restart of the TV. More fixes are in the
+        <NuxtLink to="/guides/steam-deck-tv">TV and dock guide</NuxtLink>.
+      </li>
+    </ul>
+    <p>
+      The previous SteamOS version is in the boot menu that opens with <strong>...</strong> and Power. The
+      <NuxtLink to="/guides/steam-deck-factory-reset">reset guide</NuxtLink> shows it step by step. If the Deck does not get past the logo, see
+      <NuxtLink to="/guides/steam-deck-not-turning-on">Steam Deck not turning on</NuxtLink>.
     </p>
 
     <h2>How to switch to Desktop Mode</h2>

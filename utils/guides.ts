@@ -79,7 +79,7 @@ export const guides: Guide[] = [
   {
     path: "/guides/steam-deck-desktop-mode",
     title: "Steam Deck Desktop Mode",
-    summary: "Switch to the desktop and back, the trackpad and keyboard controls, and installing apps with Discover.",
+    summary: "Switch to the desktop and back, fix a Deck that is stuck there, the controls, and installing apps with Discover.",
   },
   {
     path: "/guides/steam-deck-factory-reset",
