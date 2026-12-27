@@ -59,7 +59,7 @@ export const guides: Guide[] = [
   {
     path: "/guides/install-chrome-steam-deck",
     title: "Install Chrome on Steam Deck",
-    summary: "Get Google Chrome from Discover, add it to Game Mode, then give single sites their own shortcuts.",
+    summary: "Add Chrome from the Non-Steam tab or from Discover, then give single sites their own shortcuts.",
   },
   {
     path: "/guides/steam-deck-tv",

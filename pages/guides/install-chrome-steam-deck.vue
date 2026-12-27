@@ -2,7 +2,7 @@
 const faq = [
   {
     q: "Can you install Chrome on Steam Deck?",
-    a: "Yes. Switch to Desktop Mode and install Google Chrome from the Discover Software Center. Discover installs it as a flatpak from Flathub.",
+    a: "Yes. In Game Mode, the Non-Steam tab of your library offers to add Chrome while it is empty. You can also switch to Desktop Mode and install Google Chrome from the Discover Software Center, as a flatpak from Flathub.",
   },
   {
     q: "Will a SteamOS update remove Chrome?",
@@ -35,13 +35,25 @@ useHead({
 <template>
   <GuidePage
     seo-title="How to Install Chrome on Steam Deck and Add It to Game Mode"
-    description="How to install Google Chrome on Steam Deck from Discover, add it to Game Mode as a non-Steam game, and give single websites their own Chrome shortcuts."
+    description="Two ways to install Chrome on Steam Deck: from the Non-Steam tab in Game Mode, or from Discover in Desktop Mode. Plus shortcuts for single websites."
     heading="Install Google Chrome on Steam Deck"
     eyebrow="CHROME ON STEAM DECK"
+    updated="2026-12-27"
   >
     <p class="guide-lead">
-      Steam Deck does not come with Chrome, but it takes a few minutes to add. You install it once in Desktop Mode, then add it to your library so it opens from Game Mode like a game. After that, the generator can turn
-      any website into its own Chrome shortcut.
+      Steam Deck does not come with Chrome, but it takes a few minutes to add. If your library has no non-Steam apps yet, Steam can add it for you in Game Mode. Otherwise you install it once in Desktop Mode, then add it
+      to your library so it opens like a game. After that, the generator can turn any website into its own Chrome shortcut.
+    </p>
+
+    <h2>The quick way: add Chrome in Game Mode</h2>
+    <ol class="guide-steps">
+      <li>Press the <strong>STEAM</strong> button, open <strong>Library</strong> and press <strong>R1</strong> until you reach the <strong>Non-Steam</strong> tab.</li>
+      <li>While the tab is empty, Steam offers to add Chrome. Accept and let it install.</li>
+      <li>Start Chrome from the same tab.</li>
+    </ol>
+    <p>
+      <a href="https://beebom.com/how-install-google-chrome-steam-deck/" target="_blank" rel="noreferrer">Beebom's walkthrough</a> shows the screens. No offer in the tab means you already have a non-Steam app there. In
+      that case, or if the install hangs, follow the four steps below.
     </p>
 
     <h2>1. Switch to Desktop Mode</h2>
