@@ -22,6 +22,24 @@ const faq = [
   },
 ];
 
+const keys = [
+  { what: "Create or Share button, for screenshots and clips", key: "F" },
+  { what: "Stream menu, shows the current Mbps", key: "Ctrl+O" },
+  { what: "PlayStation button", key: "Esc" },
+  { what: "Touchpad click", key: "T" },
+  { what: "Mute the microphone", key: "Ctrl+M" },
+  { what: "Zoom in, cuts off the edges", key: "Ctrl+Z" },
+  { what: "Stretch to fill the screen", key: "Ctrl+S" },
+  { what: "End the session", key: "Ctrl+Q" },
+];
+
+const settings = [
+  ["Resolution", "1080p", "720p"],
+  ["FPS", "60 fps", "60 fps"],
+  ["Bitrate", "Automatic (30000)", "Automatic (10000)"],
+  ["Codec", "H265", "H265"],
+];
+
 useHead({
   script: [
     {
@@ -38,17 +56,20 @@ useHead({
 
 <template>
   <GuidePage
-    seo-title="Chiaki on Steam Deck: PS5 and PS4 Remote Play with chiaki-ng"
-    description="Set up chiaki-ng, formerly chiaki4deck, on Steam Deck: install it from Discover, register your PS5 or PS4, add it to Game Mode and set up the controls."
-    heading="How to play your PS5 on Steam Deck with chiaki-ng"
+    seo-title="Chiaki on Steam Deck: Setup, Best Settings and Controls"
+    description="Set up chiaki-ng on Steam Deck to play your PS5 or PS4: install it, the best settings, all controls, and fixes for crackling sound, flashes and lag."
+    heading="Chiaki on Steam Deck: play your PS5 with chiaki-ng"
     eyebrow="STEAM DECK CHIAKI"
     published="2026-12-01"
+    updated="2026-12-28"
   >
     <p class="guide-lead">
       <a href="https://github.com/chiaki-ng/chiaki-ng" target="_blank" rel="noreferrer">chiaki-ng</a> is an open-source PlayStation Remote Play client. Games run on your PS5 or PS4, and the Steam Deck shows the picture
       and sends your button presses back. It is a native Linux app, not a website, so the generator on this site does not install it. This guide follows chiaki-ng's own
       <a href="https://chiaki-ng.github.io/chiaki-ng/setup/" target="_blank" rel="noreferrer">setup docs</a> and Sony's Remote Play help pages.
     </p>
+
+    <p>Already installed? Go to the <a href="#settings">best settings</a>, the <a href="#controls">controls</a> or the <a href="#fixes">fixes for sound and lag</a>.</p>
 
     <h2>Chiaki, chiaki4deck and chiaki-ng</h2>
     <p>
@@ -137,7 +158,7 @@ useHead({
     </p>
     <p>Then double-click <strong>Return to Gaming Mode</strong> on the desktop and launch chiaki-ng from the Non-Steam tab of your library.</p>
 
-    <h2>Controls in the default layout</h2>
+    <h2 id="controls">Controls on the Steam Deck</h2>
     <p>
       If you added the shortcut by hand, open the controller settings for chiaki-ng in Game Mode, go to <strong>Community Layouts</strong> and pick <strong>chiaki4deck+ mic</strong> by gmoney23. The
       <a href="https://chiaki-ng.github.io/chiaki-ng/setup/controlling/" target="_blank" rel="noreferrer">controller docs</a> describe what it maps:
@@ -149,18 +170,78 @@ useHead({
       <li>Gyro aims like the right stick while your thumb rests on the right stick. Games with their own motion controls get the Deck's gyro directly.</li>
     </ul>
     <p>
+      These functions also have a key. The Create button (Share on a PS4) and the stream menu are not on a button in the default layout as the docs describe it. To add one, edit the layout, pick a button you don't use
+      and give it the key from this table.
+    </p>
+    <table class="guide-table">
+      <thead>
+        <tr>
+          <th scope="col">What it does</th>
+          <th scope="col">Key</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr v-for="k in keys" :key="k.key">
+          <td>{{ k.what }}</td>
+          <td>
+            <kbd>{{ k.key }}</kbd>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p>For two keys together, add the first one, press the gear next to it, choose <strong>Add sub command</strong> and enter the second.</p>
+    <p>
       Ending the session runs Ctrl+Q. With <strong>Action on Disconnect</strong> left at Ask in the settings, chiaki-ng then asks whether to put the console to sleep. A DualSense works too. For its haptics over USB and
       its adaptive triggers, the docs say to turn on the PS5 features option in chiaki-ng's settings and turn off Steam Input for the controller in Game Mode.
     </p>
 
-    <h2>Stream settings</h2>
+    <h2 id="settings">Best chiaki-ng settings for Steam Deck</h2>
     <p>
-      For a PS5, the docs suggest streaming at 1080p even though the Deck's screen is 800p, because the higher resolution carries more color detail. If you see white or green flashes, choppy audio or lag, they suggest
-      720p first and 30 fps as the last step. If only one game flashes, they suggest turning off VSync in that game's own settings.
+      Open the settings with the gear at the top right and go to the Stream tab. These values are from the
+      <a href="https://chiaki-ng.github.io/chiaki-ng/setup/configuration/#choosing-your-remote-play-settings" target="_blank" rel="noreferrer">docs</a>, whose author plays on a Deck with a PS5. The app keeps one set for
+      home (Local) and one for outside (Remote).
     </p>
+    <table class="guide-table">
+      <thead>
+        <tr>
+          <th scope="col">PS5</th>
+          <th scope="col">Local</th>
+          <th scope="col">Remote</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr v-for="row in settings" :key="row[0]">
+          <th scope="row">{{ row[0] }}</th>
+          <td>{{ row[1] }}</td>
+          <td>{{ row[2] }}</td>
+        </tr>
+      </tbody>
+    </table>
+    <ul>
+      <li><strong>Deck OLED:</strong> choose H265 HDR as the codec if your PS5 is connected to an HDR TV or monitor. A Deck LCD shows that stream too, but without HDR.</li>
+      <li><strong>PS4:</strong> 720p at 60 fps. A PS4 Pro can do 1080p.</li>
+      <li><strong>Hardware decoder,</strong> in the Video tab: leave it on Auto.</li>
+      <li><strong>PS5 features,</strong> in the General tab: turn them on, and games that support haptics play them through the Deck's trackpads.</li>
+      <li><strong>One console only:</strong> turn on auto-connect, and chiaki-ng goes to it as soon as you start the app.</li>
+    </ul>
     <p>
-      HDR needs a PS5 with HDR turned on and connected to an HDR TV or monitor, the <strong>H265 HDR (PS5 only)</strong> codec in chiaki-ng and an HDR screen such as the Steam Deck OLED. chiaki-ng has to run in Game Mode
-      for it. On a Deck with an LCD the picture is tone mapped instead.
+      1080p makes sense although the Deck's screen only has 800 lines, because the stream then carries more color detail. For HDR, chiaki-ng also has to run in Game Mode. To see whether it works, press the ... button and
+      open the gear: with HDR on, there is a purple and blue label next to Brightness.
+    </p>
+
+    <h2 id="fixes">Fix crackling sound, flashes and lag</h2>
+    <p>The docs trace choppy sound and white or green flashes mostly to the Wi-Fi connection. Try these in order and stop when it is fixed:</p>
+    <ol class="guide-steps">
+      <li><strong>Did a Deck OLED just wake up?</strong> Turn Wi-Fi off and on again in the Deck's settings. The docs blame the Deck's Wi-Fi driver, so an update of chiaki-ng can't fix it.</li>
+      <li><strong>Check the settings above.</strong> The hardware decoder makes the biggest difference. Without it, the Deck's processor has to do the work.</li>
+      <li><strong>Connect the console by cable</strong> and use the 5 GHz network for the Deck.</li>
+      <li><strong>Go down to 720p.</strong> It needs a third of the bandwidth: 10,000 instead of 30,000 Kbps.</li>
+      <li><strong>Only one game flashes?</strong> Turn off VSync in that game. If it has a quality and a performance mode, choose performance.</li>
+      <li><strong>Go down to 30 fps.</strong> Keep this for last, because you notice it the most.</li>
+    </ol>
+    <p>
+      <strong>The PSN login says that the connection timed out?</strong> That page belongs to Sony. The docs advise pressing Enter again every few seconds for at least 20 seconds, then reloading the page, then trying
+      another browser.
     </p>
 
     <h2>Playing away from home</h2>

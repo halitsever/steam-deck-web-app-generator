@@ -54,7 +54,7 @@ export const guides: Guide[] = [
   {
     path: "/guides/steam-deck-chiaki",
     title: "Chiaki on Steam Deck",
-    summary: "PS5 and PS4 Remote Play with chiaki-ng, formerly chiaki4deck: install, register the console and set up Game Mode controls.",
+    summary: "PS5 and PS4 Remote Play with chiaki-ng, formerly chiaki4deck: install, best settings, controls and fixes for sound and lag.",
   },
   {
     path: "/guides/install-chrome-steam-deck",
