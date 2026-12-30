@@ -1,7 +1,5 @@
 <p align="center" class="logo-section">
-<img src="https://raw.githubusercontent.com/halitsever/steam-deck-web-app-generator/main/public/icon.png" alt="Steam Deck Web App Generator icon" height="80" width="80"/>
-</br>
-<img src="https://halitsever-api.vercel.app/api/repo-title?title=Steam%20Deck%20Web%20App%20Generator">
+<img src="assets/readme-banner.webp" width="100%" alt="Steam Deck Web App Generator: add any website to Steam as a non-Steam game"/>
 
 <p align="center">
 Steam Deck web app generator: a Nuxt app that creates a shortcut script to add any website to Steam as a non-Steam game, so it opens in Chrome from Game Mode.
