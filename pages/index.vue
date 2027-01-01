@@ -16,6 +16,7 @@ const byteCount = computed(() => new Blob([script.value]).size);
       </div>
       <h1 id="panel-title">Add any website to your Steam Deck</h1>
       <p class="panel-sub">Turn any website or web app into a non-Steam game that opens in Chrome from Game Mode. Fill the fields, generate the script, and run it once in Desktop Mode.</p>
+      <p class="panel-sub">Want an icon for a game you own on Steam? Use the <NuxtLink to="/guides/steam-shortcut-generator">Steam shortcut generator</NuxtLink>.</p>
     </div>
 
     <div class="panel-body">
