@@ -104,7 +104,7 @@ export const guides: Guide[] = [
   {
     path: "/guides/steam-deck-spotify",
     title: "Spotify on Steam Deck",
-    summary: "The Spotify app, the web player in Chrome or a Decky plugin, and keeping music on while you play.",
+    summary: "Your phone over Bluetooth, the Spotify app, the web player or a Decky plugin, and a fix for no sound.",
   },
   {
     path: "/guides/steam-deck-sudo-password",
