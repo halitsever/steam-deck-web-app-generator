@@ -7,6 +7,11 @@ export interface Guide {
 /** Feeds the guides index, the home page links and the footer of each guide. */
 export const guides: Guide[] = [
   {
+    path: "/guides/steam-shortcut-generator",
+    title: "Steam shortcut generator",
+    summary: "Turn Steam store links into desktop shortcuts for Windows, Steam Deck, Linux, Mac, ES-DE and Cocoon.",
+  },
+  {
     path: "/guides/steam-deck-youtube",
     title: "Watch YouTube on Steam Deck in Game Mode",
     summary: "Add youtube.com as a full-screen Chrome shortcut or use the VacuumTube TV app, and stop videos from glitching.",
