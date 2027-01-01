@@ -24,7 +24,7 @@ export const guides: Guide[] = [
   {
     path: "/guides/steam-deck-geforce-now",
     title: "GeForce NOW on Steam Deck",
-    summary: "Download NVIDIA's Steam Deck app, fix the installer prompt and set up trackpad controls.",
+    summary: "Install NVIDIA's app, work out how much data it uses and fix common problems.",
   },
   {
     path: "/guides/steam-deck-amazon-luna",
