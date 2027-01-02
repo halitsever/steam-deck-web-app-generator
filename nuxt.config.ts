@@ -29,4 +29,13 @@ export default defineNuxtConfig({
   },
 
   modules: ["@nuxt/icon"],
+
+  experimental: {
+    /** its random build id sits in the main script, so every deploy gave that file a new name */
+    appManifest: false,
+    defaults: {
+      /** links in view loaded the scripts of every guide, 43 files instead of 16; now they load on hover or touch */
+      nuxtLink: { prefetchOn: { visibility: false, interaction: true } },
+    },
+  },
 });
