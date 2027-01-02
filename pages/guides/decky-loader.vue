@@ -159,9 +159,10 @@ useHead({
     </p>
     <GuideDeckyPlugins />
     <p>
-      For more frames per second, read the <NuxtLink to="/guides/steam-deck-lossless-scaling">Lossless Scaling guide</NuxtLink> first: the version in the store is an old one. To install a plugin, press
-      <strong>…</strong>, open the plug icon, then the shop icon at the top. Start with two or three. If something breaks, you know where to look. More on artwork is in the
-      <NuxtLink to="/guides/steamgriddb-steam-deck">SteamGridDB guide</NuxtLink>, and on voice chat in the <NuxtLink to="/guides/steam-deck-discord">Discord guide</NuxtLink>.
+      For more frames per second, read the <NuxtLink to="/guides/steam-deck-lossless-scaling">Lossless Scaling guide</NuxtLink> first: the version in the store is an old one. The same goes for
+      <NuxtLink to="/guides/decky-sunshine">Decky Sunshine</NuxtLink>, which streams the Deck to a TV. To install a plugin, press <strong>…</strong>, open the plug icon, then the shop icon at the top. Start with two or
+      three. If something breaks, you know where to look. More on artwork is in the <NuxtLink to="/guides/steamgriddb-steam-deck">SteamGridDB guide</NuxtLink>, and on voice chat in the
+      <NuxtLink to="/guides/steam-deck-discord">Discord guide</NuxtLink>.
     </p>
 
     <h2>How to update Decky Loader</h2>
