@@ -4,6 +4,9 @@ const INSTALLER = "https://github.com/SteamDeckHomebrew/decky-installer/releases
 const NOTICE = "https://github.com/SteamDeckHomebrew/decky-loader/issues/1027";
 const DOWNGRADE = "https://github.com/SteamDeckHomebrew/decky-loader/issues/994";
 const BLOCKED = "https://github.com/SteamDeckHomebrew/decky-loader/issues/1024";
+const FREEZE = "https://github.com/SteamDeckHomebrew/decky-loader/issues/1037";
+const PRE = "https://github.com/SteamDeckHomebrew/decky-loader/releases/tag/v4.0.2-pre1";
+const MEMORY = "https://github.com/SteamDeckHomebrew/decky-loader/issues/983";
 const WIPE = "https://github.com/SteamDeckHomebrew/decky-loader/issues/1030";
 const STORE = "https://plugins.deckbrew.xyz";
 const SITE = "https://decky.xyz";
@@ -57,14 +60,16 @@ useHead({
     heading="Decky Loader on Steam Deck: install, fix and best plugins"
     eyebrow="DECKY LOADER"
     published="2026-12-26"
+    updated="2027-01-02"
   >
     <p class="guide-lead">
       Decky Loader adds plugins to the Steam Deck's Game Mode. You install it from Desktop Mode. <strong>If it vanished</strong>, run the same installer again and choose the latest release. Your plugins and settings
       stay.
     </p>
     <p>
-      <strong>December 2026:</strong> a Steam update on December 16 changed the interface and broke Decky 3.3.1 and many plugins. <a :href="NOTICE" target="_blank" rel="noreferrer">Decky 4.0.0 was made for it</a>. Update
-      Decky and Steam first, then the plugins. On December 26, only 8 of the 121 plugins in the store had an update from after that day, so some may still be broken.
+      <strong>January 2027:</strong> a Steam update on December 16 changed the interface and broke Decky 3.3.1 and many plugins. <a :href="NOTICE" target="_blank" rel="noreferrer">Decky 4.0.0 was made for it</a>. Update
+      Decky and Steam first, then the plugins. On January 2, only 9 of the 121 plugins in the store had an update from after that day, so some may still be broken. A test version,
+      <a :href="PRE" target="_blank" rel="noreferrer">4.0.2-pre1</a>, came out on January 1 and fixes a freeze when you install a plugin from a file.
     </p>
 
     <h2>How to install Decky Loader</h2>
@@ -88,6 +93,18 @@ useHead({
       <li>Still nothing, or you are on Beta or Preview? Run it once more and choose <strong>update to latest prerelease</strong>.</li>
       <li>Last resort: make a copy of the <code>homebrew</code> folder in your home folder, choose <strong>wipe decky loader</strong>, install again and add your plugins from the store.</li>
     </ol>
+    <h3>The Deck freezes in Game Mode after the update</h3>
+    <p>
+      Several people <a :href="FREEZE" target="_blank" rel="noreferrer">report a frozen screen</a> since 4.0.0, often with SteamGridDB installed. The Deck is not broken. Get to the desktop and remove Decky from there:
+    </p>
+    <ol class="guide-steps">
+      <li>Connect a USB keyboard with a hub or an adapter.</li>
+      <li>Restart, and press <strong>Ctrl + Alt + ;</strong> at the first SteamOS logo. This comes from the Decky team and opens Desktop Mode.</li>
+      <li>Run the installer and choose <strong>uninstall</strong>. Your plugins stay on the Deck.</li>
+    </ol>
+    <p>No keyboard? Two people got control back by starting their last game as soon as the Deck was up. From there, disable the plugins and switch to the desktop.</p>
+
+    <h3>Other errors</h3>
     <table class="guide-table">
       <thead>
         <tr>
@@ -113,6 +130,10 @@ useHead({
           <td>SteamGridDB got an update on December 19. CSS Loader's last one is from October. For <a :href="WIPE" target="_blank" rel="noreferrer">one user</a> a wipe and a fresh install brought CSS Loader back</td>
         </tr>
         <tr>
+          <th scope="row">Games stutter or crash after a plugin update</th>
+          <td>A leftover plugin process can <a :href="MEMORY" target="_blank" rel="noreferrer">fill the memory</a>. Restart the Deck after you update plugins. A fix is in the prerelease 4.0.2-pre1</td>
+        </tr>
+        <tr>
           <th scope="row">Steam never updates</th>
           <td>A file called <code>steam.cfg</code> can block updates. <a :href="BLOCKED" target="_blank" rel="noreferrer">That was the cause for one user</a></td>
         </tr>
@@ -133,12 +154,13 @@ useHead({
 
     <h2>Best Decky Loader plugins</h2>
     <p>
-      These are 33 popular ones I picked from <a :href="STORE" target="_blank" rel="noreferrer">the Decky store</a> on December 26, 2026. An older date doesn't prove that a plugin is broken, but a recent one is a good
-      sign after the Steam change.
+      These are 33 popular ones I picked from <a :href="STORE" target="_blank" rel="noreferrer">the Decky store</a> on January 2, 2027. An older date doesn't prove that a plugin is broken, but a recent one is a good sign
+      after the Steam change.
     </p>
     <GuideDeckyPlugins />
     <p>
-      To install one, press <strong>…</strong>, open the plug icon, then the shop icon at the top. Start with two or three. If something breaks, you know where to look. More on artwork is in the
+      For more frames per second, read the <NuxtLink to="/guides/steam-deck-lossless-scaling">Lossless Scaling guide</NuxtLink> first: the version in the store is an old one. To install a plugin, press
+      <strong>…</strong>, open the plug icon, then the shop icon at the top. Start with two or three. If something breaks, you know where to look. More on artwork is in the
       <NuxtLink to="/guides/steamgriddb-steam-deck">SteamGridDB guide</NuxtLink>, and on voice chat in the <NuxtLink to="/guides/steam-deck-discord">Discord guide</NuxtLink>.
     </p>
 
@@ -181,7 +203,7 @@ useHead({
       </li>
     </ul>
     <p>
-      Sources: <a :href="REPO" target="_blank" rel="noreferrer">the project's README</a>, its installer scripts, issue tracker and plugin store, and Bazzite's setup script, all read on December 26, 2026. I read what the
+      Sources: <a :href="REPO" target="_blank" rel="noreferrer">the project's README</a>, its installer scripts, issue tracker and plugin store, and Bazzite's setup script, all read on January 2, 2027. I read what the
       installer does line by line, but I have not run it on a Deck.
     </p>
 

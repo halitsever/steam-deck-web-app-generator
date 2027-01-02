@@ -132,6 +132,11 @@ export const guides: Guide[] = [
     summary: "Install, update and uninstall it, get it back when it is not showing up, and pick from 33 popular plugins.",
   },
   {
+    path: "/guides/steam-deck-lossless-scaling",
+    title: "Lossless Scaling on Steam Deck",
+    summary: "Install the new Decky plugin, find the multiplier and FPS cap for your screen, and fix games that stopped starting.",
+  },
+  {
     path: "/guides/steamgriddb-steam-deck",
     title: "SteamGridDB artwork on Steam Deck",
     summary: "Covers and logos for non-Steam shortcuts with SGDBoop or the Decky Loader plugin, fixes for SGDBoop, the API key, and a maker for your own cover in the right size.",
