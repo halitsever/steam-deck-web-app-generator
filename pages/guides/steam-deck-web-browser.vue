@@ -65,7 +65,10 @@ useHead({
     <ol class="guide-steps">
       <li>Press the <strong>STEAM</strong> button, choose <strong>Power</strong>, then <strong>Switch to Desktop</strong>.</li>
       <li>Install a browser such as Google Chrome or Firefox from the <strong>Discover Software Center</strong> on the taskbar, then open it.</li>
-      <li>Browse with the right trackpad as the mouse and press <strong>STEAM + X</strong> for the on-screen keyboard.</li>
+      <li>
+        Browse with the right trackpad as the mouse and press <strong>STEAM + X</strong> for the on-screen keyboard. If nothing opens, see
+        <NuxtLink to="/guides/steam-deck-keyboard">keyboard not showing up in Desktop Mode</NuxtLink>.
+      </li>
     </ol>
     <p>That works, but you leave your games behind. The next section puts any browser in Game Mode instead.</p>
 
@@ -143,8 +146,8 @@ useHead({
     <p>
       There are walkthroughs for specific services too:
       <NuxtLink to="/guides/steam-deck-youtube">YouTube</NuxtLink>, <NuxtLink to="/guides/steam-deck-netflix">Netflix</NuxtLink>, <NuxtLink to="/guides/steam-deck-discord">Discord</NuxtLink>,
-      <NuxtLink to="/guides/steam-deck-spotify">Spotify</NuxtLink>, <NuxtLink to="/guides/steam-deck-xbox-cloud-gaming">Xbox Cloud Gaming</NuxtLink> and
-      <NuxtLink to="/guides/steam-deck-geforce-now">GeForce NOW</NuxtLink>.
+      <NuxtLink to="/guides/steam-deck-spotify">Spotify</NuxtLink>, <NuxtLink to="/guides/steam-deck-xbox-cloud-gaming">Xbox Cloud Gaming</NuxtLink>,
+      <NuxtLink to="/guides/steam-deck-geforce-now">GeForce NOW</NuxtLink> and <NuxtLink to="/guides/steam-deck-amazon-luna">Amazon Luna</NuxtLink>.
     </p>
 
     <h2>A browser inside the Steam menu: the Decky plugin</h2>

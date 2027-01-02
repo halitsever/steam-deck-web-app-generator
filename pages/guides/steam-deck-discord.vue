@@ -70,7 +70,8 @@ useHead({
       Discover installs Discord from
       <a href="https://flathub.org/apps/com.discordapp.Discord" target="_blank" rel="noreferrer">Flathub</a>
       as the flatpak <code>com.discordapp.Discord</code>, with Discord Inc. listed as its developer. Flathub's page also says the flatpak runs in a sandbox, and that the sandbox stops three features from working out of
-      the box: Game Activity, unrestricted file access and Rich Presence. So your friends may not see which game you are playing, and you may only reach some folders when you attach a file.
+      the box: Game Activity, unrestricted file access and Rich Presence. So your friends may not see which game you are playing, and you may only reach some folders when you attach a file. To post a game screenshot,
+      first <NuxtLink to="/guides/steam-deck-screenshot">find the Steam Deck screenshots folder</NuxtLink>.
     </p>
     <p>
       Keep one more thing in mind: Discord's own
@@ -183,9 +184,9 @@ useHead({
 
     <h2>Controls for Discord in Game Mode</h2>
     <p>
-      Discord has no controller layout of its own. Press <strong>STEAM + X</strong> for the on-screen keyboard when you type. For a pointer, open the Discord shortcut's controller settings and pick a template that uses
-      the right trackpad as a mouse. Microsoft's and NVIDIA's Steam Deck guides use <strong>Gamepad with Mouse Trackpad</strong> for their browser shortcuts, and the same template suits Discord in either the app or
-      Chrome.
+      Discord has no controller layout of its own. Press <strong>STEAM + X</strong> for the on-screen keyboard when you type, or <NuxtLink to="/guides/steam-deck-keyboard">connect a Bluetooth keyboard</NuxtLink> for long
+      chats. For a pointer, open the Discord shortcut's controller settings and pick a template that uses the right trackpad as a mouse. Microsoft's and NVIDIA's Steam Deck guides use
+      <strong>Gamepad with Mouse Trackpad</strong> for their browser shortcuts, and the same template suits Discord in either the app or Chrome.
     </p>
 
     <h2>Game activity and Rich Presence</h2>
