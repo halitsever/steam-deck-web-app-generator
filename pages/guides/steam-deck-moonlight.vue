@@ -39,7 +39,7 @@ useHead({
     heading="Moonlight on Steam Deck: how to set it up and which settings to use"
     eyebrow="STEAM DECK MOONLIGHT"
     published="2026-11-30"
-    updated="2026-12-24"
+    updated="2027-01-02"
   >
     <p class="guide-lead">
       <a href="https://moonlight-stream.org/" target="_blank" rel="noreferrer">Moonlight</a> is an open-source app that streams games from your PC to another device. The PC runs a host app such as Sunshine, and the Steam
@@ -224,6 +224,59 @@ useHead({
       section of its settings that forwards the ports for you, if your router allows UPnP. Where that does not work, for example behind carrier-grade NAT, you can put both devices on Tailscale or ZeroTier and add the PC
       to Moonlight by its address on that network.
     </p>
+
+    <h2>Apollo or Sunshine on the PC?</h2>
+    <p>
+      <a href="https://github.com/ClassicOldSong/Apollo" target="_blank" rel="noreferrer">Apollo</a> is a version of Sunshine with one big extra for the Deck: on Windows it creates a virtual monitor in the size and frame
+      rate that Moonlight asks for. The PC then draws the game at 1280x800, so the black bars go away, and its real monitor does not have to be on.
+    </p>
+    <ul class="guide-steps">
+      <li><strong>Take Apollo</strong> if the PC runs Windows and you fight with black bars or have no monitor connected.</li>
+      <li>
+        <strong>Stay with Sunshine</strong> on Linux or a Mac, where Apollo has no virtual monitor, or if you want regular updates. Apollo's last stable version, 0.4.6, is from July 2025. Sunshine's is from September
+        2026.
+      </li>
+    </ul>
+    <p>
+      Nothing changes on the Deck: you use the same Moonlight app. Remove other virtual monitor drivers from the PC first, as Apollo's makers advise, and don't run Sunshine next to it. Set Moonlight to Native (1280x800)
+      and 60 or 90 FPS. If a second device gets <strong>Permission Denied</strong>, allow it to launch apps on Apollo's own page. Only the first device you pair gets every right.
+    </p>
+
+    <h2>Useful shortcuts during a stream</h2>
+    <table class="guide-table">
+      <thead>
+        <tr>
+          <th scope="col">Press</th>
+          <th scope="col">What it does</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th scope="row">Menu + View + L1 + R1</th>
+          <td>Ends the stream</td>
+        </tr>
+        <tr>
+          <th scope="row">Ctrl + Alt + Shift + S</th>
+          <td>Shows speed and delay on the picture</td>
+        </tr>
+        <tr>
+          <th scope="row">Ctrl + Alt + Shift + Z</th>
+          <td>Gives mouse and keyboard back to the Deck</td>
+        </tr>
+        <tr>
+          <th scope="row">Ctrl + Alt + Shift + M</th>
+          <td>Changes how the mouse moves, for desktop work or games</td>
+        </tr>
+        <tr>
+          <th scope="row">Ctrl + Alt + Shift + V</th>
+          <td>Types your copied text on the PC</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>The ones with Ctrl need a keyboard, or a back button in Steam Input that you set to those keys.</p>
+
+    <h2>Stream from the Deck instead</h2>
+    <p>To send the Deck's own screen to a TV, phone or PC, Sunshine has to run on the Deck. The <NuxtLink to="/guides/decky-sunshine">Decky Sunshine guide</NuxtLink> shows how.</p>
 
     <h2>Moonlight or Steam Remote Play?</h2>
     <p>

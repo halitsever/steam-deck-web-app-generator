@@ -57,6 +57,11 @@ export const guides: Guide[] = [
     summary: "Stream games from your PC with Sunshine: setup, the best settings for LCD and OLED, and fixes for a black screen or double input.",
   },
   {
+    path: "/guides/decky-sunshine",
+    title: "Decky Sunshine plugin",
+    summary: "Stream the Deck's own screen to a TV, phone or PC, with the plugin version that works and fixes for a black screen or failed pairing.",
+  },
+  {
     path: "/guides/steam-deck-chiaki",
     title: "Chiaki on Steam Deck",
     summary: "PS5 and PS4 Remote Play with chiaki-ng, formerly chiaki4deck: install, best settings, controls and fixes for sound and lag.",

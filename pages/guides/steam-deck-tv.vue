@@ -277,6 +277,8 @@ useHead({
       own a gaming PC, stream from that instead and leave the Deck out of it.
     </p>
 
+    <p>Want to see emulators or other launchers on the TV as well? <NuxtLink to="/guides/decky-sunshine">Decky Sunshine</NuxtLink> sends the whole screen of the Deck.</p>
+
     <h2>Related guides</h2>
     <p>
       Next you need something to hold: <NuxtLink to="/guides/steam-deck-controller">connect a PS5, PS4 or Xbox controller</NuxtLink>. For films, read what the Deck can do with
