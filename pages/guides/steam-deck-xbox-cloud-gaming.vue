@@ -234,6 +234,10 @@ useHead({
       <strong>Discover</strong> (it is <a href="https://flathub.org/apps/io.github.unknownskl.greenlight" target="_blank" rel="noreferrer">on Flathub</a>), add it to Steam, and sign in with the account you use on the
       console. To get an Xbox button, map one of the Deck's back buttons to the <strong>N</strong> key. Greenlight is not a Microsoft product either.
     </p>
+    <p>
+      To hold a separate pad instead of the Deck, <NuxtLink to="/guides/steam-deck-controller">pair an Xbox controller with the Steam Deck</NuxtLink>. If your console is a PlayStation,
+      <NuxtLink to="/guides/steam-deck-chiaki">chiaki-ng streams a PS5 or PS4</NuxtLink> in the same way.
+    </p>
 
     <h2>The quick route: a Chrome shortcut</h2>
     <p>
